@@ -1,6 +1,33 @@
 {
   "findings": [
     {
+      "id": "miso-summer-2029-plant-schedules",
+      "new": "Matching four Wisconsin and Iowa gas projects in Illinois’s November draft to their public operating schedules removes an estimated 3,485 MW of credited supply in summer 2029. At fixed demand and other draft assumptions, MISO goes from 1,946 MW above its requirement to 1,539 MW below it.",
+      "prior": "Illinois’s draft warned of timing risk and published group capacity totals. The 2025 delay study exempted fast-tracked projects. The June OMS–MISO survey used an April project list. We matched four November requests to operating schedules and reconstructed their share of the draft’s gas capacity.",
+      "prior_sources": [
+        {
+          "label": "November 2026 Illinois draft, chapter 4",
+          "url": "https://ipa.illinois.gov/content/dam/soi/en/web/ipa/documents/20261113_draft-ra-mitigation-plan.pdf#page=120"
+        },
+        {
+          "label": "2025 Illinois construction-delay case",
+          "url": "https://ipa.illinois.gov/content/dam/soi/en/web/ipa/documents/20251215-illinois-ra-study-2025-final.pdf#page=143"
+        },
+        {
+          "label": "June 2026 OMS–MISO survey",
+          "url": "https://cdn.misoenergy.org/20260604%20OMS-MISO%20Survey%20Results%20Workshop%20Presentation761711.pdf#page=5"
+        }
+      ],
+      "matters": "Illinois Power Agency planners can show a four-plant delay case alongside the regional summer 2029 balance. Crediting imports for central and southern Illinois still requires the coincident demand and the surplus that transmission lines can deliver.",
+      "works": [
+        "001a00cbb3432830ffb9288e8a91e41a478bbe6d9de25a2f52dcc85bad96d64c"
+      ],
+      "page": "/results/illinois-power",
+      "tags": [
+        "electricity"
+      ]
+    },
+    {
       "id": "permian-known-source-coverage",
       "new": "Across 13 flight days in the 2024 New Mexico Permian campaign, no day covered every summer 2021 source location in both intensive survey areas. On the day with the best coverage shared by both areas, May 17, footprints included 29 of 61 eastern locations and 29 of 32 western ones.",
       "prior": "The campaign study described repeat coverage of the two areas and estimated how long large methane releases lasted. EDF published earlier source locations and histories. We matched those earlier locations to each day’s flight footprints to count the sources a route comparison could observe.",
@@ -18,7 +45,7 @@
       "works": [
         "00111a72eb9d3fea1a88105bbc04a7f566298910f3b637030bff95248df8391a"
       ],
-      "page": "/results",
+      "page": "/results/permian-flights",
       "tags": [
         "methane"
       ]
