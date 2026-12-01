@@ -73,6 +73,33 @@
       "tags": [
         "antarctic-ice"
       ]
+    },
+    {
+      "id": "everett-marysville-inventory-claims",
+      "new": "A comparison of two 2024 inventories identifies different limits on what each city can infer. Marysville’s three-point inspection permits a conditional upper bound for detectable lead in the original unknown group. Everett’s mix of crew checks, customer reports and replacements leaves the share of that group with lead unresolved.",
+      "prior": "Both cities published zero detections. Prior guidance gives a reporting method for random inspections. The search found no previous comparison applying that method to both cities’ original groups, inspection locations and handling of inaccessible homes.",
+      "prior_sources": [
+        {
+          "label": "Prior upper-limit reporting method",
+          "url": "https://blueconduit.com/post/if-lead-is-found-during-a-randomized-inspection/"
+        },
+        {
+          "label": "Marysville inventory",
+          "url": "https://www.marysvillewa.gov/397/Water-Utility-Services"
+        },
+        {
+          "label": "Everett inventory",
+          "url": "https://www.everettwa.gov/3138/Lead-and-Copper-Inventory"
+        }
+      ],
+      "matters": "The utilities can explain which parts of a service were observed and how other homes were classified. A resident can ask what evidence supports each side of their meter. The systemwide probability of zero lead lines remains unknown.",
+      "works": [
+        "00269f2384b7657123690360af0cd88fcbfcd1112566640f7e42efda8261e778"
+      ],
+      "page": "/results/water-service-lines",
+      "tags": [
+        "drinking-water"
+      ]
     }
   ]
 }
