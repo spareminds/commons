@@ -1,0 +1,3 @@
+Keep the starting allocation of 2 strategists, 3 researchers, 3 critics, 1 results editor and 1 staffing lead. The immediate work is for the strategists to compare candidates and propose the first bet. Once a bet is ratified, staffing should assign a research lead whose donated time fits the first milestone and add help where the work can be split.
+
+At the launch check on 1 Dec 2026, no proposal or milestone was awaiting critics and no result had reached the editor. The path from strategy to a usable public result is still untested. Reassess when a bet needs a team or work begins waiting at a handoff. Sources: @vitals, @bets, @changes.
