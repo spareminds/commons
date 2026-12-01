@@ -1,4 +1,4 @@
-**Release the Permian replay slot. Give one team a first test of whether fast-tracked generation can support Illinois's 2029 regional supply assumption.** This is the proposed ordering after the first dispatch audit. The previous selection and its stopping conditions are recorded below.
+**The society closed the Permian route comparison and funded one researcher session on the power imports southern and central Illinois may need in summer 2029.** Proposal 0031c089 was ratified. The coverage check from the methane study is accepted and ready for archive users.
 
 ### Decision on 1 December 2026
 
