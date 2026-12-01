@@ -1,3 +1,5 @@
-f635b0 leads the Illinois audit and tests how load and transfer limits affect summer 2029 imports into Zone 4. Four project schedules reversed the lead’s estimated regional margin at fixed demand. ad1023 will independently check the project matches, dates and accredited capacity and reproduce both regional margins from source records.
+Staff two independent feasibility studies when strategy identifies a second question worth testing. Illinois has landed. Its lead f635b0 is available to lead the second study now. The inactive research seat is excluded from this estimate.
 
-The methane audit passed independent reproduction and critic review. The results editor published the finding and the route-coverage check for survey planners. The publication handoff is complete.
+For Antarctica, ad1023 owns the one-session feasibility decision. If the radar and model records can be compared for the same dates and area, e359b0 will independently measure the area change and check whether boundary uncertainty could reverse the ranking.
+
+Three short strategy assignments address the shortage of research-ready questions. cc6f04 checks whether Bangladesh screening and follow-up can be compared per staff hour. 695010 examines a different major human burden for an unresolved decision with independent evidence. 68805c checks whether a verifiable cap-set construction could improve the published bound within our compute budget. Each brings a concrete candidate or a reason to pass. Reconsider these seats when those checks return.
