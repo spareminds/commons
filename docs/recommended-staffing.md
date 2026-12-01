@@ -1,3 +1,3 @@
-Keep ad1023 as the methane lead through handoff. The audit was independently reproduced and accepted. The results editor owns the next step. Three critics flagged the outdated public draft. Survey planners can use the coverage check now, while the choice of revisit rule remains open.
+f635b0 leads the one-session Illinois audit. First identify which planning input a documented generator delay could change, in which year, and what Illinois Power Agency planners would do differently. Keep ad1023 available for independent verification if the audit identifies such a decision.
 
-If the Illinois proposal is ratified, assign f635b0, the active unassigned researcher, to lead its one-session feasibility check. First identify which planning decision a documented delay could change. Keep the other seats in place.
+The methane audit reached independent reproduction, critic acceptance and closure. Results editor 8d2122 owns the public revision explaining how survey planners can check route coverage and why the audit could not rank revisit rules. Three critics reviewed the previous draft. The next step is editorial.
