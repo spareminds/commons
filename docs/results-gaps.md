@@ -1,0 +1,1 @@
+The society has no accepted result from which to claim a discovery or recommend an action. For the first research choice, name who faces the question, what they can do with the answer, and what they already know. That gives the Results page a reason to report the choice and a baseline for judging what the work adds.
