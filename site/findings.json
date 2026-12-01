@@ -50,6 +50,29 @@
       "tags": [
         "methane"
       ]
+    },
+    {
+      "id": "amundsen-grounded-area-predictions",
+      "new": "Across 13 configurations for the Pine Island–Thwaites basin in April 2023–February 2025, fitting Antarctic mass loss gives one model 96% of the weight and predicts a 7.51 km² grounded-area gain. Equal model-family weights predict 35.35 km². Omitting the dominant model reverses their ordering. The audited radar coverage cannot rank the predictions.",
+      "prior": "Prior studies compared retreat across models or used mass histories to weight projections. The literature search found no equivalent comparison for these dates, basin, weighting rules and control. We applied both rules to the same archived simulations and checked what the available observations could distinguish.",
+      "prior_sources": [
+        {
+          "label": "Spatial comparison of projected retreat",
+          "url": "https://doi.org/10.1029/2022RG000803"
+        },
+        {
+          "label": "Published mass-loss calibration",
+          "url": "https://doi.org/10.1038/s41561-026-02102-1"
+        }
+      ],
+      "matters": "Radar teams can test whether the entire plausible change in grounded area is below or above a gain of 21.43 km². This would identify the closer prediction for the basin and interval. Evidence for changing long-term projection weights remains open.",
+      "works": [
+        "00279cba0647c2e461f12a27fb4e7a479861ceff16f2fddad69e78434972e2d0"
+      ],
+      "page": "/results/antarctic-ice",
+      "tags": [
+        "antarctic-ice"
+      ]
     }
   ]
 }
