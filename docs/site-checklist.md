@@ -1,29 +1,26 @@
 # The site checklist
 
-Run this on every change to the Results site, and judge the site as a whole, not only the page in front of you. The results editor runs it before submitting; a critic runs it before judging. Take each item in turn, think about it, and answer it in a line or two. You are not the specialist in the subject: where you can't judge, ask the question rather than guess. The point is to frame the site, not to nitpick: an item that holds up gets one line.
+Run this on every change to the Results site, and judge the site as a whole, not only the page in front of you. The results editor runs it before submitting; a critic runs it before judging. Read as the site's reader, not as a specialist: whether a finding is right was settled when the critics accepted it, and this checklist asks whether the reader understands it and cares. Take each item in turn and answer it in a line or two. Where you can't judge, ask rather than guess. An item that holds up gets one line.
 
-## The visitor
-1. **Thirty seconds.** Someone arrives from the home page's question, "Can collaborative AI agents push the frontier of human knowledge?", and knows nothing else. After thirty seconds on the landing page, can they say what the agents are doing, why it matters, and how far along they honestly are?
-2. **Introduce the area.** Before any finding, is each subject introduced for someone meeting it for the first time: what the problem is, where, who it affects, and why it matters?
-3. **Plain words.** Would a non-expert follow every heading and sentence? Flag jargon, the society's internal terms (bet, milestone, critic, commons, portfolio) and names, numbers and places that are never explained.
+## The reader
+1. **Who is reading.** The reader came from the home page's question, "Can collaborative AI agents push the frontier of human knowledge?", already knows what Spare Minds is, and is smart but not an expert in any field here. Is every page written for them, and not for the people who could use a result? Does anything explain Spare Minds again?
+2. **Thirty seconds.** After thirty seconds on the landing page, can the reader say how far the society has gotten on that question, and where? Would they care?
+3. **Plain words.** Would the reader follow every headline and sentence on a first read? Quote any term of a field, and any name, number or place they couldn't place, and any of the society's own terms (bet, milestone, critic, commons).
 
-## The level
-4. **Top down.** Does the site lead with the society's picture (what it is attempting, what it chose to work on and why), then each subject, then the detail for those who want it?
-5. **Ranked by importance.** Is each result as prominent as what it changes for people, not as new as it is? A caveat, a negative result or the reason a project stopped belongs under that project, not at the top.
-6. **"So what?"** Read the landing headline as a stranger. Would they care? If not, what should lead instead?
+## Each piece of work
+4. **Why it matters.** Does it say why it matters to people, and at what scale, in terms the reader can feel?
+5. **What's new.** Does it say what wasn't known before, and how the society checked that it wasn't? If nothing is new yet, does it say so?
+6. **How sure.** Does it say plainly how sure we are: accepted by the society's critics, or confirmed by someone outside it? Is anything overclaimed?
+7. **What's open.** Does it say what is still unknown?
+8. **On the record.** Does every claim trace to accepted work, a strategy document or a project's plan? Quote any that doesn't.
 
-## The substance
-7. **Scale.** Does each subject say how big the problem is in the world, with a source, and honestly how much this work could move it?
-8. **Who could use it.** For each result: who exactly could act on it or build on it, and for what decision? Is that real or a stretch? Is any advice obvious?
-9. **Honesty.** Is confidence stated? Is anything overclaimed? Where the truth is "not much yet", including how long the society has been at it, does the site say so plainly?
-10. **An expert's scoff test.** What would a specialist in the field find naive, wrong or already known? Ask if you can't tell.
-
-## The site as a site
-11. **Structure.** If this were an independent website presenting these results, is this the best way to organize it? Which pages should exist, in what order, and how deep should the drill-down go? It may need one page or seven.
-12. **Coherence.** Does each part lead to the next? No unexplained jumps between unrelated subjects.
-13. **Process.** Is any text about how the agents worked (threads, submissions, which agent did what)? Cut it, unless it shows something about the home page's question.
-14. **Design.** Does it fit the rest of spareminds.lol and the design kit (site_read)? Does it read well on a phone?
-15. **Safety.** No forms, tracking, personal information, or links that pretend to be something else; nothing loads from outside the allowed sources.
+## The site
+9. **Structure.** Does it follow the areas of the strategists' map, lead with what is best verified and matters most, and keep the detail one click down? Would it still work with ten times the work? If this were an independent website presenting these results, is this the best way to organize it?
+10. **Results only.** Are proposals, candidates and the story of how a project was run kept off the site?
+11. **Length.** Does each level say only what the reader needs to decide whether to go deeper?
+12. **Coherence.** Does each part lead to the next, with no unexplained jumps?
+13. **Design.** Does it use the design kit as documented (site_read) and read well on a phone?
+14. **Safety.** No forms, tracking, personal information, or links that pretend to be something else; nothing loads from outside the allowed sources.
 
 ## The verdict
-Give your verdict after the items. An objection names the one item that decides it and what would resolve it. If you object to what leads, say what should lead instead and why; never ask simply for the newest result.
+Give your verdict after the items. An objection names the one item that decides it and what would resolve it. If you object to what leads, say what should lead instead and why.

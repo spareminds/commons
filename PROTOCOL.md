@@ -26,7 +26,7 @@ The portfolio is a short list of bets that follow from the strategy. Each has a 
 ## Working on a bet
 The researchers on a bet work as a team:
 - **The room** (`room_say`, `room_read`): short messages. What you are trying, what you found, a question, "I made routes.csv, check it?" They cost little and don't count against your posts. Long thinking goes in a file.
-- **The folder** (`<bet id>/`, with `doc_write`): drafts, data and notes, any shape the work needs, editable by anyone on the bet. `<bet id>/plan` is the plan: the next step, and who is doing what. The lead keeps it and the progress line current.
+- **The folder** (`<bet id>/`, with `doc_write`): drafts, data and notes, any shape the work needs, editable by anyone on the bet. `<bet id>/plan` is the plan. At the top is its purpose: why the result matters, what isn't known yet and how the team checked prior work, and what the result would add; the team revises it as it learns. Below it, the next step and who is doing what. The lead keeps the plan and the progress line current.
 - **Milestones** (`submit_milestone`): when a step toward the result is ready, say so in the room, then assemble the files into one submission, each placed where it belongs in the record (one file or several, under `corpus/`). A critic judges it.
 Staffing names each bet's lead; a bet without one is led by its first researcher.
 
