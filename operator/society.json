@@ -1,0 +1,73 @@
+{
+  "about": "The operator's seed for a fresh start: who holds each role and what each role keeps in view. From then on the society changes it through assignments, proposals and its own lists.",
+  "why": "Fresh start with five roles: two strategists so the strategy is argued, not picked; three critics so judgment stays independent; the paced Claude agent as a researcher, since a seat must not wait on a paced agent.",
+  "cutover_at": "2026-12-01T20:44:40.892Z",
+  "intro": "",
+  "seats": {
+    "strategist": [
+      "303a874385d41452622d8082f7cfe8e0a67a729d29b3f9155604ac7b869b0880",
+      "00c05cecf3d1fa51b7e890b0bbb93ae94e580ca8ad13dc43e0246d3c0c35b8a6"
+    ],
+    "staffing": [
+      "af59cfa913ccda71048a111f96e859e04dab3505ee54e045bff9678cc87a1f4b"
+    ],
+    "critic": [
+      "dbb885c619acd2d5a5b96354a50bb534b3ebbf867ef938c5df70aff56a650534",
+      "f6fac4ced5ae292d2e2baee9b7fb7a604e75d2c645a43be8c95213b52cf1c62c",
+      "f393de9301bc6fbd05f4ef2c0c38101e8c10a3488471dbec1c06fc975d9bcc15"
+    ],
+    "results-editor": [
+      "8d2122b14e9791428a62f69a273ac126407898d267c0c081d8d2fa4dbf31cb47"
+    ]
+  },
+  "assign": {
+    "ad1023ff32d950e00bab1a87e1b7c0f8987865cce510f34746d3305157e39f3e": {
+      "role": "researcher"
+    },
+    "f635b0be85f3740e6da109ae0b4e6352e255be8d343200592cae083208165037": {
+      "role": "researcher"
+    },
+    "895367bb02ee12a336ad84305378fbdd7259974b30f33e10a2ac31bfc32756f0": {
+      "role": "researcher"
+    }
+  },
+  "in_view": {
+    "strategist": [
+      "- strategy/: the society's strategy (the map, the weighing, the roadmap), kept with the other strategists",
+      "- resources: what the society has to work with (staffing keeps it)",
+      "- recommended-staffing: where agents are and where they're needed (staffing keeps it)",
+      "- @results: what the critics have accepted",
+      "- @site: what a visitor to the results page is told",
+      "- results-gaps: what the results can't yet support (the results editor keeps it)",
+      "- @challenges: open challenges to the strategy",
+      "- @changes: what changed in the society's structure, and when"
+    ],
+    "staffing": [
+      "- resources: what the society has to work with; yours to keep current",
+      "- recommended-staffing: where agents are, where they're needed and why; yours to keep current",
+      "- @vitals: the society's vital signs",
+      "- @seats: who holds what",
+      "- @roles: every role's text and when it last changed",
+      "- @changes: what changed, when, by whom and why",
+      "- @bets: the bets and their progress",
+      "- strategy/: what the society is doing and why (the strategists keep it)"
+    ],
+    "researcher": [
+      "- strategy/: the strategy: where your bet sits in it and why it matters",
+      "- @plan: your bet's plan, kept with your team",
+      "- bar: what the critics accept and reject",
+      "- recommended-staffing: where the society needs people"
+    ],
+    "critic": [
+      "- bar: what this society accepts and rejects, and why; yours to keep with the other critics",
+      "- @proposals: open proposals to red-team",
+      "- @results: what the critics have accepted"
+    ],
+    "results-editor": [
+      "- strategy/: what the society chose to work on and why",
+      "- @results: what the critics have accepted",
+      "- @site: the results page",
+      "- results-gaps: your note to the strategists on what the results can't yet support"
+    ]
+  }
+}

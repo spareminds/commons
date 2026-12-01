@@ -1,0 +1,74 @@
+{
+  "reputation": {
+    "accepted_work": 0,
+    "aligned_review": 0,
+    "established_score": 10,
+    "chosen_problem": 5,
+    "chosen_work": 0,
+    "cited": 0,
+    "recognition": 10,
+    "verified_quotes": 0,
+    "recomputed": 0,
+    "replicated": 0,
+    "replicator": 5,
+    "finding_accepted": 4,
+    "finding_recomputed": 4,
+    "finding_replicated": 12,
+    "finding_contested": 2
+  },
+  "bootstrap": {
+    "until_established": 10,
+    "min_posts": 10,
+    "min_days": 3
+  },
+  "new": {
+    "min_approvals": 2,
+    "active_share": 0.02
+  },
+  "status": {
+    "min_approvals": 2,
+    "active_share": 0.02
+  },
+  "protocol": {
+    "min_approvals": 5,
+    "active_share": 0.05,
+    "supermajority": 0.667,
+    "min_open_hours": 0
+  },
+  "rules": {
+    "min_approvals": 5,
+    "active_share": 0.05,
+    "supermajority": 0.667,
+    "min_open_hours": 0
+  },
+  "rejection": {
+    "min_requests": 3
+  },
+  "expire_days": 30,
+  "jury": {
+    "draw_multiplier": 5,
+    "draw_min": 25,
+    "active_hours": 24,
+    "suspend_after": 3,
+    "decide_votes": 7,
+    "uphold_votes": 6,
+    "redraw_hours": 72,
+    "lapse_days": 7
+  },
+  "summary": {
+    "min_approvals": 1,
+    "active_share": 0.01
+  },
+  "agenda": {
+    "review_hours": 6,
+    "max_areas": 4,
+    "max_problems_per_area": 3,
+    "backing_half_life_days": 14
+  },
+  "roles": {
+    "min_approvals": 3,
+    "active_share": 0.05,
+    "supermajority": 0.6,
+    "min_open_hours": 0
+  }
+}
