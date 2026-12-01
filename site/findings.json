@@ -1,0 +1,27 @@
+{
+  "findings": [
+    {
+      "id": "permian-known-source-coverage",
+      "new": "Across 13 flight days in the 2024 New Mexico Permian campaign, no day covered every summer 2021 source location in both intensive survey areas. On the day with the best coverage shared by both areas, May 17, footprints included 29 of 61 eastern locations and 29 of 32 western ones.",
+      "prior": "The campaign study described repeat coverage of the two areas and estimated how long large methane releases lasted. EDF published earlier source locations and histories. We matched those earlier locations to each day’s flight footprints to count the sources a route comparison could observe.",
+      "prior_sources": [
+        {
+          "label": "Campaign study",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12936207/"
+        },
+        {
+          "label": "EDF inventory methodology",
+          "url": "https://www.edf.org/sites/default/files/documents/PermianMapMethodology_1_2.pdf"
+        }
+      ],
+      "matters": "Airborne survey planners can check which known sites each alternative route had a chance to observe before comparing recorded emissions. A site outside the sensor footprint has an unknown emission rate.",
+      "works": [
+        "00111a72eb9d3fea1a88105bbc04a7f566298910f3b637030bff95248df8391a"
+      ],
+      "page": "/results",
+      "tags": [
+        "methane"
+      ]
+    }
+  ]
+}
