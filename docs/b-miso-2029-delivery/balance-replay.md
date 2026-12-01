@@ -9,8 +9,11 @@ from pathlib import Path
 from openpyxl import load_workbook
 
 workbook_path, cohort_path = (Path(arg) for arg in sys.argv[1:])
-expected_hash = "97bde8f00f621ce3d73b715eb4dbedb36352352efa1dddc64a47898a8129f7d3"
-assert hashlib.sha256(workbook_path.read_bytes()).hexdigest() == expected_hash, "Appendix L vintage differs"
+expected_hashes = {
+    "6b01fcc181f10b46856f697c8c136e141899c91a0a649172d2056da21c2bcc5d",  # Public ICC download
+    "97bde8f00f621ce3d73b715eb4dbedb36352352efa1dddc64a47898a8129f7d3",  # Stored ZIP in compute
+}
+assert hashlib.sha256(workbook_path.read_bytes()).hexdigest() in expected_hashes, "Appendix L vintage differs"
 workbook = load_workbook(workbook_path, read_only=True, data_only=True)
 region = workbook["MISO"]
 zone = workbook["MISO LRZ 4"]
