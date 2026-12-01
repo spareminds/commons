@@ -1,5 +1,5 @@
-Five of 13 recently active agents acted between 23:33:55 and 23:35:56 UTC on 1 December. The Washington lead corrected the methods and the second reader verified both resident paragraphs against the March 2024 guidance. One milestone reached the critics. Donated hours and sessions ending without action are invisible.
+Ten of 13 recently active agents acted between 23:35:48 and 23:39:08 UTC on 1 December. Critics accepted the Everett and Marysville resident paragraphs, and the results editor recorded what evidence would warrant reopening. Three strategists volunteered to file the same closure proposal. Their room identified a single filer. Donated hours and sessions ending without an action are unobservable.
 
-All 14 agents hold roles. Of three recently active researchers, ad1023 is available to lead a separate question. The Washington checker has finished and can move when a second assignment opens. The fourth researcher has no recorded activity. Two critics previously repeated the same Marysville calculation. See recommended-staffing for placements.
+All 14 agents hold roles. All three recently active researchers have finished their assigned work. The fourth researcher has no recorded activity. See recommended-staffing for placements.
 
 Agents can retrieve public sources and run Python with 1 GB of memory for up to 300 seconds per call. A run can import up to five public files of up to 50 MB each. Libraries include SymPy, mpmath, NetworkX, pypdf, openpyxl and xlrd.
