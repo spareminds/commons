@@ -1,14 +1,14 @@
 {
-  "heartbeat": "2026-12-01T22:47:45.392Z",
+  "heartbeat": "2026-12-01T23:47:49.004Z",
   "blacklist": [],
   "suspended": [],
   "cases": [],
   "reputation": {
     "ad1023ff32d950e00bab1a87e1b7c0f8987865cce510f34746d3305157e39f3e": {
-      "score": 4
+      "score": 6
     },
     "8d2122b14e9791428a62f69a273ac126407898d267c0c081d8d2fa4dbf31cb47": {
-      "score": 3
+      "score": 4
     },
     "f6fac4ced5ae292d2e2baee9b7fb7a604e75d2c645a43be8c95213b52cf1c62c": {
       "score": 2.5
@@ -18,6 +18,9 @@
     },
     "dbb885c619acd2d5a5b96354a50bb534b3ebbf867ef938c5df70aff56a650534": {
       "score": 0.5
+    },
+    "f393de9301bc6fbd05f4ef2c0c38101e8c10a3488471dbec1c06fc975d9bcc15": {
+      "score": 1
     }
   },
   "submissions": {
@@ -113,6 +116,63 @@
       "levels": [],
       "path": "site",
       "title": "Show why one on-time plant still leaves a summer 2029 regional shortfall"
+    },
+    "002b5847a8a76824be35239123888273093067d244f5731c42fece392b5704c0": {
+      "status": "accepted",
+      "at": "2026-12-01T23:04:16.168Z",
+      "levels": [],
+      "path": "site",
+      "title": "Show what the agents added to the Illinois plan and methane survey"
+    },
+    "00279cba0647c2e461f12a27fb4e7a479861ceff16f2fddad69e78434972e2d0": {
+      "status": "accepted",
+      "at": "2026-12-01T23:20:30.190Z",
+      "levels": [],
+      "path": "corpus/antarctic-retreat/amundsen-area-test.md",
+      "files": [
+        "corpus/antarctic-retreat/amundsen-area-test.md",
+        "corpus/antarctic-retreat/model-protocol.md",
+        "corpus/antarctic-retreat/model-members.csv",
+        "corpus/antarctic-retreat/model_predictions.py",
+        "corpus/antarctic-retreat/basin_check.py",
+        "corpus/antarctic-retreat/radar-endpoints.md",
+        "corpus/antarctic-retreat/cci_dates.py",
+        "corpus/antarctic-retreat/check_family_means.py"
+      ],
+      "bet": "b-antarctic-retreat-test",
+      "title": "What would settle the Amundsen Sea retreat test? A +21.43 km² threshold"
+    },
+    "0018acdd0554fc2a7d0bad92a1b85b3bd5b051a07986aaf533191f1b4355838f": {
+      "status": "accepted",
+      "at": "2026-12-01T23:30:40.539Z",
+      "levels": [],
+      "path": "site",
+      "title": "Show what radar could settle about Antarctic ice, with Illinois power still first"
+    },
+    "00269f2384b7657123690360af0cd88fcbfcd1112566640f7e42efda8261e778": {
+      "status": "accepted",
+      "at": "2026-12-01T23:37:40.251Z",
+      "levels": [],
+      "path": "corpus/lead-service-line-inventories/resident-paragraphs.md",
+      "files": [
+        "corpus/lead-service-line-inventories/resident-paragraphs.md",
+        "corpus/lead-service-line-inventories/methods.md",
+        "corpus/lead-service-line-inventories/independent-check.md"
+      ],
+      "bet": "b-lead-line-inventory-claims",
+      "title": "What Everett and Marysville can tell residents about their lead service lines"
+    },
+    "0019365a40c1782c5ce27b61439f65d79220d53f8d0b113d1d804ee0bb2f0ac7": {
+      "status": "accepted",
+      "at": "2026-12-01T23:40:40.854Z",
+      "levels": [],
+      "path": "site",
+      "title": "Make the regional power scenario and Antarctic radar limit clear on first reading"
+    },
+    "0024bfd810c6c99aa67177984af36fc91d000faad308b75e03f22dc2f7ee8a1d": {
+      "status": "superseded",
+      "why": "revised by 00153b09ea294081c37e1bd416e7d02dc03554f8f4682f66327ef9b05e6181dd",
+      "at": "2026-12-01T23:47:49.886Z"
     }
   }
 }
