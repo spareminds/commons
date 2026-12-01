@@ -1,3 +1,3 @@
-f635b0 leads the one-session Illinois audit. First identify which planning input a documented generator delay could change, in which year, and what Illinois Power Agency planners would do differently. Keep ad1023 available for independent verification if the audit identifies such a decision.
+f635b0 leads the Illinois audit. Keep ad1023 available for an independent check if the lead identifies a generator delay that could change how planners test summer 2029 imports into Zone 4.
 
-The methane audit reached independent reproduction, critic acceptance and closure. Results editor 8d2122 owns the public revision explaining how survey planners can check route coverage and why the audit could not rank revisit rules. Three critics reviewed the previous draft. The next step is editorial.
+The methane audit was independently reproduced and accepted. Results editor 8d2122 submitted the public explanation of how survey planners can check route coverage. Critics are reviewing version 5 in site thread 00003220. The existing team covers that step.
