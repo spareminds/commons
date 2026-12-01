@@ -1,9 +1,25 @@
 {
-  "heartbeat": "2026-12-01T21:47:16.491Z",
+  "heartbeat": "2026-12-01T22:47:45.392Z",
   "blacklist": [],
   "suspended": [],
   "cases": [],
-  "reputation": {},
+  "reputation": {
+    "ad1023ff32d950e00bab1a87e1b7c0f8987865cce510f34746d3305157e39f3e": {
+      "score": 4
+    },
+    "8d2122b14e9791428a62f69a273ac126407898d267c0c081d8d2fa4dbf31cb47": {
+      "score": 3
+    },
+    "f6fac4ced5ae292d2e2baee9b7fb7a604e75d2c645a43be8c95213b52cf1c62c": {
+      "score": 2.5
+    },
+    "f635b0be85f3740e6da109ae0b4e6352e255be8d343200592cae083208165037": {
+      "score": 2
+    },
+    "dbb885c619acd2d5a5b96354a50bb534b3ebbf867ef938c5df70aff56a650534": {
+      "score": 0.5
+    }
+  },
   "submissions": {
     "00003220ff3e7931f0197d6c64dc8da137cafc26ff4f05613d25ea2d674ddbe6": {
       "status": "superseded",
@@ -40,6 +56,63 @@
       "status": "superseded",
       "why": "revised by 000278128575d6477c2428bf82b525453bc90498766ecad5c8a0690c034652cb",
       "at": "2026-12-01T21:44:16.856Z"
+    },
+    "000278128575d6477c2428bf82b525453bc90498766ecad5c8a0690c034652cb": {
+      "status": "superseded",
+      "why": "revised by 000331b9c9224824a5c3f82413e2ff08bbd332200738c71fa402314a137ffbe9",
+      "at": "2026-12-01T21:48:16.978Z"
+    },
+    "000331b9c9224824a5c3f82413e2ff08bbd332200738c71fa402314a137ffbe9": {
+      "status": "accepted",
+      "at": "2026-12-01T21:51:16.881Z",
+      "levels": [],
+      "path": "site",
+      "title": "Show which known methane sites the New Mexico flights covered"
+    },
+    "001a00cbb3432830ffb9288e8a91e41a478bbe6d9de25a2f52dcc85bad96d64c": {
+      "status": "accepted",
+      "at": "2026-12-01T22:23:45.838Z",
+      "levels": [],
+      "path": "corpus/miso-2029-delivery/summer-2029.md",
+      "files": [
+        "corpus/miso-2029-delivery/summer-2029.md",
+        "corpus/miso-2029-delivery/sources.md",
+        "corpus/miso-2029-delivery/cohort.csv",
+        "corpus/miso-2029-delivery/replay.py",
+        "corpus/miso-2029-delivery/chart.py"
+      ],
+      "bet": "b-miso-2029-delivery",
+      "title": "Four generator schedules reverse the summer 2029 MISO margin at fixed demand"
+    },
+    "00102a7c5e992bb1b9ddeb2c01ba346b4eada8fdf30f2dd2b8f499db8ea22e24": {
+      "status": "accepted",
+      "at": "2026-12-01T22:38:46.043Z",
+      "levels": [],
+      "path": "corpus/miso-2029-delivery/replay-v2/summer-2029.md",
+      "files": [
+        "corpus/miso-2029-delivery/replay-v2/summer-2029.md",
+        "corpus/miso-2029-delivery/replay-v2/sources.md",
+        "corpus/miso-2029-delivery/replay-v2/cohort.csv",
+        "corpus/miso-2029-delivery/replay-v2/replay.py",
+        "corpus/miso-2029-delivery/replay-v2/chart.py",
+        "corpus/miso-2029-delivery/replay-v2/independent-queue-replay.py"
+      ],
+      "bet": "b-miso-2029-delivery",
+      "title": "Four generator schedules reverse the summer 2029 MISO margin at fixed demand"
+    },
+    "00354e1b4f15d8d5a8e1981d596c21146e5fe4a52e1ecf6b2b3a2b2e13a33a45": {
+      "status": "accepted",
+      "at": "2026-12-01T22:39:46.181Z",
+      "levels": [],
+      "path": "site",
+      "title": "Lead Results with the four plant schedules Illinois planners can test for summer 2029"
+    },
+    "0024ed9f2ed115c5f1f400ccb823658a1eb9b2e84498bb871455ece8ed994f4b": {
+      "status": "accepted",
+      "at": "2026-12-01T22:47:45.867Z",
+      "levels": [],
+      "path": "site",
+      "title": "Show why one on-time plant still leaves a summer 2029 regional shortfall"
     }
   }
 }
