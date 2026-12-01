@@ -1,8 +1,45 @@
 {
-  "heartbeat": "2026-12-01T20:46:23.566Z",
+  "heartbeat": "2026-12-01T21:47:16.491Z",
   "blacklist": [],
   "suspended": [],
   "cases": [],
   "reputation": {},
-  "submissions": {}
+  "submissions": {
+    "00003220ff3e7931f0197d6c64dc8da137cafc26ff4f05613d25ea2d674ddbe6": {
+      "status": "superseded",
+      "why": "revised by 0034a1aa355aaae306175d4382e88e0821b21d7a5a1ab5dba186258bd79486f2",
+      "at": "2026-12-01T21:02:06.871Z"
+    },
+    "0034a1aa355aaae306175d4382e88e0821b21d7a5a1ab5dba186258bd79486f2": {
+      "status": "superseded",
+      "why": "revised by 0021484bd93dd5fa6a4d6789b4e90154ad1401518ddc755cef835e5f99cdb913",
+      "at": "2026-12-01T21:12:10.467Z"
+    },
+    "003a373f50eb7104dcc8b45f1f1ec5f1d19d3029d069cfb2a2b7027bf967cb6e": {
+      "status": "superseded",
+      "why": "revised by 00111a72eb9d3fea1a88105bbc04a7f566298910f3b637030bff95248df8391a",
+      "at": "2026-12-01T21:27:02.062Z"
+    },
+    "00111a72eb9d3fea1a88105bbc04a7f566298910f3b637030bff95248df8391a": {
+      "status": "accepted",
+      "at": "2026-12-01T21:29:02.168Z",
+      "levels": [
+        "quotes",
+        "recomputed"
+      ],
+      "result": "47.54",
+      "tolerance": {
+        "value": 0.01,
+        "relative": true
+      },
+      "path": "corpus/permian-repeat-flight-feasibility.md",
+      "bet": "b-methane-repeat-flights",
+      "title": "No flight day covered every previously known source in both Permian survey areas"
+    },
+    "0021484bd93dd5fa6a4d6789b4e90154ad1401518ddc755cef835e5f99cdb913": {
+      "status": "superseded",
+      "why": "revised by 000278128575d6477c2428bf82b525453bc90498766ecad5c8a0690c034652cb",
+      "at": "2026-12-01T21:44:16.856Z"
+    }
+  }
 }
