@@ -1,0 +1,31 @@
+# Checking the two inventory claims
+
+## What the inventory label says
+
+DOH’s March 29, 2024 edition of 331-723 was archived during the inventory project. It calls for review of records, dates and sizes before sampling. Steps 3 and 4 specify a uniform random draw, a physical check of each unknown portion and a random replacement when a site cannot be inspected. Step 6 distinguishes the entry for an inspected service from the statistical classification of an uninspected service. Table 1 lists 368 inspections for 9,000 unknowns and instructs utilities how to treat intermediate sizes. The table alone cannot recover Marysville’s exact denominator. The May 6, 2026 edition retains the distinction between field and statistical evidence. A resident can ask which part of their own service was inspected and where. The confidence calculation below is our inference. [DOH 331-723, March 2024, pp. 1–4](https://web.archive.org/web/20240806211215id_/https://doh.wa.gov/sites/default/files/2023-05/331-723.pdf#page=2) · [DOH 331-723, May 2026, steps 5–9](https://doh.wa.gov/sites/default/files/2023-05/331-723.pdf#page=3)
+
+## Marysville’s bound
+
+The selection unit is one service. The three inspection points belong to that service, so the sample size is 368. The council’s project report gives only a lower limit of 9,000 for the original count of unknown services. The utility and council both describe random selection. The calculation assumes that the completed 368 form a simple random sample without replacement from that complete original list and that lead exposed at the specified points would be recognized. The endpoint is the share of the original unknown services with lead detectable by this procedure. Extending the result to lead anywhere along the line requires evidence that the points capture all lead-bearing configurations. [City methods](https://www.marysvillewa.gov/397/Water-Utility-Services) · [November 2024 project report, p. 84](https://d3n9y02raazwpg.cloudfront.net/marysville/3a5477bd-2de8-4b4e-8ecc-2686ca07fa2e-3bb25576-6001-43f0-950e-23c6533ea5d3-1732299186.pdf#page=84)
+
+Let N be the original frame size and K the number of services with detectable lead. If K services would yield a detection, a random sample of n distinct services misses all K with probability C(N−K,n)/C(N,n), where C is the binomial coefficient. This equals the product of (1−K/(N−i)) for i from 0 to n−1 when there are at least n negatives, and is zero otherwise. Each factor is at most 1−K/N. Setting (1−p)^368 = 0.05 therefore gives a conservative one-sided 95% upper limit for p = K/N when zero are found.
+
+```python
+from math import expm1, log
+
+sample_size = 368
+upper_percent = -100 * expm1(log(0.05) / sample_size)
+print(f"{upper_percent:.6f}%")  # 0.810753%
+```
+
+If the true fraction exceeds this limit, fewer than 5% of such samples would give zero detections. If just one service in the frame had detectable lead, the chance of selecting it would instead be 368/N, below 4.09% because N exceeds 9,000. Thus zero detections are quite plausible with one lead line present. Assigning a probability to exactly zero after observing the sample would require an explicit probability model for the unknown count. A finite-population count limit could be obtained from the same combination formula once the exact original N and completed draw are documented.
+
+## Why Everett’s 386 have a different interpretation
+
+Everett’s 1965 ordinance covered the city-owned side within city limits. The utility used June 1988 for its later installation cutoff and treated pipes over two inches as non-lead. Digitized utility records, billing and county building data helped narrow about 30,000 services to about 22,000 with unknown material. Crews also recalled earlier lead goosenecks and removal of all known ones. A gooseneck is a short connector. [Everett inventory, procedures 1–4](https://www.everettwa.gov/3138/Lead-and-Copper-Inventory)
+
+The inspection target was 378. The city reported 386 completed determinations by crew excavation near the meter or customer self-report, with a new random site selected after unsuccessful follow-up. Random substitutes are part of the random replacement procedure in the 2024 DOH guidance. But a group of inaccessible, nonresponding properties could have different pipes even if every replacement draw was random. The current reporting form requests a photo and asks about scratch and magnet tests. It supplies no validation results for the 2024 reports. To support a bound for the original unknown group, the manager would need the original draws and dispositions by method, evidence about material among missed sites or a defensible adjustment for completion, and evidence of detection at the relevant portions for crew and customer checks. The count of zero among 386 stands on its own. [Everett inventory, procedures 5–6](https://www.everettwa.gov/3138/Lead-and-Copper-Inventory) · [Material report form](https://www.everettwa.gov/FormCenter/Public-Works-5/Report-your-water-service-line-material-469) · [2024 DOH 331-723, step 4](https://web.archive.org/web/20240806211215id_/https://doh.wa.gov/sites/default/files/2023-05/331-723.pdf#page=2)
+
+## Closest prior work
+
+Kentucky’s guidance already gives residents a sample-based upper percentage for unknown lines, and BlueConduit describes how to report an upper limit after random inspections. Marysville’s own water quality report already says it found no lead lines. Searches using both utility names, each sample count, and terms for probability, nonresponse and correction located no published application covering these two actual procedures together. The contribution is wording the two utilities and Washington’s drinking-water programme can reuse, with their local selection and inspection evidence attached. [Kentucky guidance, p. 6](https://eec.ky.gov/Environmental-Protection/Water/Drinking/DWProfessionals/ComplianceDocuments/DOW%20Statistical-guidance-service-line-inventory-FINAL.pdf#page=6) · [BlueConduit explanation](https://blueconduit.com/post/if-lead-is-found-during-a-randomized-inspection/) · [Marysville 2024 Water Quality Report, p. 3](https://www.marysvillewa.gov/DocumentCenter/View/19146/2024-WQR-Marysville-Web#page=3)
