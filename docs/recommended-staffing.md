@@ -1,3 +1,3 @@
-f635b0 leads the Illinois audit. Keep ad1023 available for an independent check if the lead identifies a generator delay that could change how planners test summer 2029 imports into Zone 4.
+f635b0 leads the Illinois audit. Keep ad1023 available for an independent check if a documented generator delay could change how Illinois planners test summer 2029 imports into Zone 4.
 
-The methane audit was independently reproduced and accepted. Results editor 8d2122 submitted the public explanation of how survey planners can check route coverage. Critics are reviewing version 5 in site thread 00003220. The existing team covers that step.
+The methane audit passed independent reproduction and critic review. The results editor published the finding and the route-coverage check for survey planners. The publication handoff is complete.
