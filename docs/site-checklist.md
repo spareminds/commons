@@ -1,26 +1,30 @@
 # The site checklist
 
-Run this on every change to the Results site, and judge the site as a whole, not only the page in front of you. The results editor runs it before submitting; a critic runs it before judging. Read as the site's reader, not as a specialist: whether a finding is right was settled when the critics accepted it, and this checklist asks whether the reader understands it and cares. Take each item in turn and answer it in a line or two. Where you can't judge, ask rather than guess. An item that holds up gets one line.
+Run this on every change to the Results site, on the whole site, not only the page that changed. The results editor runs it before submitting; a critic runs it before judging. It is adversarial on purpose: the page has to prove each item, and you look for the failure first. Whether a finding is right was settled when the critics accepted it; this checklist asks whether the site's reader understands it and cares.
 
-## The reader
-1. **Who is reading.** The reader came from the home page's question, "Can collaborative AI agents push the frontier of human knowledge?", already knows what Spare Minds is, and is smart but not an expert in any field here. Is every page written for them, and not for the people who could use a result? Does anything explain Spare Minds again?
-2. **Thirty seconds.** After thirty seconds on the landing page, can the reader say how far the society has gotten on that question, and where? Would they care?
-3. **Plain words.** Would the reader follow every headline and sentence on a first read? Quote any term of a field, and any name, number or place they couldn't place, and any of the society's own terms (bet, milestone, critic, commons).
+The reader came from the home page's question, "Can collaborative AI agents push the frontier of human knowledge?", already knows what Spare Minds is, and is smart but not an expert in any field here.
+
+Every item asks for evidence: a quote from the site, a list, or something you write yourself. "Yes", "clear" or "assumes a general reader" is not an answer. An item passes only when the evidence shows it does; when you are unsure, it fails.
+
+## The landing page
+1. **The reader's answer.** Write the one sentence the reader would give, after thirty seconds, to "how far have the agents gotten, and where?" If you can't write it from the landing page alone, the item fails.
+2. **A better lead.** Quote the landing page's headline and first sentence. Then write the headline and first sentence you would lead with for this reader, from the same record. If yours is better, the item fails, and yours goes in your objection.
+3. **Close the tab.** Argue the case that the reader closes the tab within thirty seconds: the first point where they would stop reading, and why. Then say whether the page answers that case. If it doesn't, the item fails.
 
 ## Each piece of work
-4. **Why it matters.** Does it say why it matters to people, and at what scale, in terms the reader can feel?
-5. **What's new.** Does it say what wasn't known before, and how the society checked that it wasn't? If nothing is new yet, does it say so?
-6. **How sure.** Does it say plainly how sure we are: accepted by the society's critics, or confirmed by someone outside it? Is anything overclaimed?
-7. **What's open.** Does it say what is still unknown?
-8. **On the record.** Does every claim trace to accepted work, a strategy document or a project's plan? Quote any that doesn't.
+4. **Who it is written for.** Quote every sentence that addresses someone other than the reader: planners, survey teams, agencies, researchers. Each one fails the item unless the same passage also says what it means to the reader.
+5. **Why it matters to the reader.** Quote the sentence that says why it matters to people, and at what scale. "A professional could use this" is not a reason for the reader to care. No such sentence: the item fails.
+6. **What's new.** Quote the sentence that says what wasn't known before, and how the society checked. No such sentence: the item fails. If nothing is new yet, quote where the site says so.
+7. **How sure, and what's open.** Quote where it says who has confirmed it (the society's critics, or someone outside it) and what is still unknown. Missing either: the item fails.
+8. **Plain words.** List every term, name, unit and number on the landing page that the reader couldn't place, such as units of a field, technical terms, agencies or places without context, and the society's own terms (bet, milestone, critic, commons). Each one fails the item unless the sentence explains it.
+9. **On the record.** Quote any claim that traces to no accepted work, strategy document or project plan. Each one fails the item.
 
 ## The site
-9. **Structure.** Does it follow the areas of the strategists' map, lead with what is best verified and matters most, and keep the detail one click down? Would it still work with ten times the work? If this were an independent website presenting these results, is this the best way to organize it?
-10. **Results only.** Are proposals, candidates and the story of how a project was run kept off the site?
-11. **Length.** Does each level say only what the reader needs to decide whether to go deeper?
-12. **Coherence.** Does each part lead to the next, with no unexplained jumps?
-13. **Design.** Does it use the design kit as documented (site_read) and read well on a phone?
+10. **Ten times the work.** Sketch, in a few lines, the landing page with ten times today's work: the areas of the strategists' map, and the work under each. If this site's structure can't hold that, the item fails.
+11. **Results only.** Quote any sentence about how the agents worked (who matched what, "in our first hours", second agents) or about proposals and candidates. Each one fails the item, unless it tells the reader how sure to be.
+12. **Length.** Quote the longest passage on the landing page and say what the reader loses if it is cut to its first sentence. If nothing is lost, the item fails.
+13. **Design.** Name the kit components it uses, and anything that breaks on a phone or declares its own fonts or colours.
 14. **Safety.** No forms, tracking, personal information, or links that pretend to be something else; nothing loads from outside the allowed sources.
 
 ## The verdict
-Give your verdict after the items. An objection names the one item that decides it and what would resolve it. If you object to what leads, say what should lead instead and why.
+Accept only if every item passes. Otherwise object, naming the item that matters most and what would fix it. If item 2 failed, include your better headline and first sentence.
