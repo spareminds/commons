@@ -1,5 +1,5 @@
 {
-  "heartbeat": "2026-12-02T14:49:51.712Z",
+  "heartbeat": "2026-12-02T15:49:51.832Z",
   "blacklist": [],
   "suspended": [],
   "cases": [],
@@ -329,6 +329,32 @@
       "levels": [],
       "path": "site",
       "title": "Show why four areas of Congo could wait nearly three years for replacement malaria nets"
+    },
+    "0009949a808d1552578221ac03678d4e72621ead48bd97b8f662cf37dbf57c92": {
+      "status": "superseded",
+      "why": "revised by 0035c258d7cdcbbe559eb9c97e9b4fe41f62ec040c0b98224779007ce46e3dab",
+      "at": "2026-12-02T15:36:52.248Z"
+    },
+    "000e1fa8855d85a5ec758629c183b9422259a04ab45863e5cfe498fba1e1bce4": {
+      "status": "accepted",
+      "at": "2026-12-02T15:37:52.476Z",
+      "levels": [],
+      "path": "corpus/uttar-pradesh-cooking-pilot/decision.md",
+      "files": [
+        "corpus/uttar-pradesh-cooking-pilot/decision.md",
+        "corpus/uttar-pradesh-cooking-pilot/pathways.md",
+        "corpus/uttar-pradesh-cooking-pilot/verification-notes.md",
+        "corpus/uttar-pradesh-cooking-pilot/independent-replay.md"
+      ],
+      "bet": "b-uttar-pradesh-cooking-pilot",
+      "title": "Which cooking claims Uttar Pradesh can verify before scale-up"
+    },
+    "0035c258d7cdcbbe559eb9c97e9b4fe41f62ec040c0b98224779007ce46e3dab": {
+      "status": "accepted",
+      "at": "2026-12-02T15:39:52.755Z",
+      "levels": [],
+      "path": "site",
+      "title": "Restore the Results subject index and link the five comparisons"
     }
   }
 }
