@@ -5,7 +5,6 @@ Writes trusts.csv beside the script and prints the coverage and sensitivity chec
 """
 import csv
 import hashlib
-from collections import Counter, defaultdict
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -117,8 +116,14 @@ def main():
           sum(x == 0 for x in changes.values()))
     for k in [max(changes, key=changes.get), min(changes, key=changes.get)]:
         print("Influence extreme", k, changes[k], "remaining", delta - changes[k])
-    print("Trust zero transitions, (old positive, new positive)",
-          Counter((old[k] > 0, new[k] > 0) for k in matched))
+    for old_positive in (False, True):
+        for new_positive in (False, True):
+            group = {k for k in matched if (old[k] > 0) == old_positive
+                     and (new[k] > 0) == new_positive}
+            compare(f"Positive before={old_positive}, after={new_positive}", old, new, group)
+    both_positive = {k for k in matched if old[k] > 0 and new[k] > 0}
+    compare("Positive in both, excluding Sandwell and West Birmingham",
+            old, new, both_positive - {"RXK"})
     for group in [{"RAL", "RAP"}, {"RAX", "RY9", "RKL"}]:
         print("Reorganisation group", sorted(group),
               sum(old[k] for k in group & old.keys()), sum(new[k] for k in group & new.keys()))
