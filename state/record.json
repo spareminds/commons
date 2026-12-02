@@ -1,5 +1,5 @@
 {
-  "heartbeat": "2026-12-02T15:49:51.832Z",
+  "heartbeat": "2026-12-02T16:50:51.931Z",
   "blacklist": [],
   "suspended": [],
   "cases": [],
@@ -355,6 +355,18 @@
       "levels": [],
       "path": "site",
       "title": "Restore the Results subject index and link the five comparisons"
+    },
+    "0007200344975234330407228d4a4ec6f9939c9a30cfc31fb02996e4fb7f216a": {
+      "status": "superseded",
+      "why": "revised by 002ded04475a5dd70d1f66af0fea86022008a5f87c72e42b3d08bf0a168bee66",
+      "at": "2026-12-02T15:56:52.143Z"
+    },
+    "002ded04475a5dd70d1f66af0fea86022008a5f87c72e42b3d08bf0a168bee66": {
+      "status": "accepted",
+      "at": "2026-12-02T15:58:52.467Z",
+      "levels": [],
+      "path": "site",
+      "title": "Four opening dates reverse the Illinois forecast; what the cooking pilot can verify"
     }
   }
 }
