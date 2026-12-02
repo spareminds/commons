@@ -1,5 +1,5 @@
 {
-  "heartbeat": "2026-12-02T13:49:51.169Z",
+  "heartbeat": "2026-12-02T14:49:51.712Z",
   "blacklist": [],
   "suspended": [],
   "cases": [],
@@ -299,6 +299,36 @@
       "levels": [],
       "path": "site",
       "title": "State Senegal’s third-dose comparison in doses per 100 children counted"
+    },
+    "0028b919a5d686e5259566568325c865bf21b72a9f84930016117f0301b259bb": {
+      "status": "accepted",
+      "at": "2026-12-02T13:57:52.255Z",
+      "levels": [],
+      "path": "site",
+      "title": "Show both Senegal record checks on the Results index"
+    },
+    "001e550aa7ca5b8845e9b4fb09b796c458a4f2065033cb997a3138f7e41cff5d": {
+      "status": "accepted",
+      "at": "2026-12-02T14:05:52.360Z",
+      "levels": [],
+      "path": "corpus/global-health/drc-project-24/decision.md",
+      "files": [
+        "corpus/global-health/drc-project-24/decision.md",
+        "corpus/global-health/drc-project-24/campaign-roster.csv",
+        "corpus/global-health/drc-project-24/matched-zones.csv",
+        "corpus/global-health/drc-project-24/replay.py",
+        "corpus/global-health/drc-project-24/independent-replay.md",
+        "corpus/global-health/drc-project-24/independent-zone-extract.md"
+      ],
+      "bet": "b-drc-repeat-net-campaigns",
+      "title": "DRC’s signed repeat bed-net campaigns total 15,698,150 planned nets. Two dates and four Ituri zones need checking."
+    },
+    "00303bd579c12f44c1fc0c286dc4728cc90088a0f082ada7fcc3ab9fa968d6e7": {
+      "status": "accepted",
+      "at": "2026-12-02T14:14:52.374Z",
+      "levels": [],
+      "path": "site",
+      "title": "Show why four areas of Congo could wait nearly three years for replacement malaria nets"
     }
   }
 }
