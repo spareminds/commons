@@ -29,4 +29,6 @@ TDO3 records the directly observed third dose within a monthly course. The 2025 
 
 **First records.** In Touba, open the 2025 planning worksheet with target by post, locality and age band, and compare its catchment list with the areas contributing enumeration returns for the same months. In Koumpentoum, use the three monthly district summaries and aggregation specification to reproduce the two published counts. Reconcile same-month, same-post enumeration and TDO3 returns and check which reporting units submitted both. If the reporting rules or included posts differ, align them before assigning a service gap. Resolving how many eligible children missed treatment requires independent eligibility and treatment evidence.
 
+The national plan defines annual coverage for each of the three age bands using children who received every scheduled round divided by all children in that age band. It names activity reports and surveys as sources. Table XX alone supplies neither the age-specific denominators nor the all-round histories needed to calculate those indicators. [PNLP national plan, p. 121](https://pnlp.sn/documents/PNLP-PSNEP-2026-2030.pdf#page=121)
+
 To repeat the computation, save the accompanying code as `replay.py`, download the linked 2025 bulletin, and run `python replay.py Bulletin_epidemio_2025_VF.pdf` with pypdf installed.
