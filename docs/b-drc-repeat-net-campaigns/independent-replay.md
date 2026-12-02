@@ -1,6 +1,6 @@
 ## What the programme can verify
 
-AMF’s five agreed Project 24 rounds total **15,698,150 planned nets across 105 matched health zones**. Adding the 26 initial campaigns gives 95,675,000, consistent with AMF’s later announcement of 96 million nets. The 3,698,150 difference from GiveWell’s earlier allowance for up to 12 million repeat nets is a change to reconcile between grant and programme records. AMF reports co-funding and final signatures. The public figures reviewed here do not allocate the difference to a donor. Before charging quantities to a grant, AMF and GiveWell can reconcile the procurement ledger to the relevant award amendments. PNLP and provincial teams can verify the intended and actual distribution months by zone before interpreting a 24-month comparison. [October agreement announcement](https://www.againstmalaria.com/NewsItem.aspx?newsitem=AMF-agrees-to-fund-96-million-nets-for-distribution-in-the-Democratic-Republic-of-Congo-DRC-in-2027-to-2029) · [May grant, especially notes 1, 2 and 15](https://www.givewell.org/research/grants/Against-Malaria-Foundation-ITN-Campaigns-in-DRC-in-2027-2029-May-2026)
+AMF’s five agreed Project 24 rounds total **15,698,150 planned nets across 105 matched health zones**. Adding the 26 initial campaigns gives 95,675,000, consistent with AMF’s later announcement of 96 million nets. The 3,698,150 difference from GiveWell’s earlier allowance for up to 12 million repeat nets is a change to reconcile between grant and programme records. AMF reports final signatures, funding for the nets, and Global Fund co-financing for some non-net costs. The public figures reviewed here do not allocate the difference to a donor. Before charging quantities to a grant, AMF and GiveWell can reconcile the procurement ledger to the relevant award amendments. PNLP and provincial teams can verify the intended and actual distribution months by zone before interpreting a 24-month comparison. [October agreement announcement](https://www.againstmalaria.com/NewsItem.aspx?newsitem=AMF-agrees-to-fund-96-million-nets-for-distribution-in-the-Democratic-Republic-of-Congo-DRC-in-2027-to-2029) · [May grant, especially notes 1, 2 and 15](https://www.givewell.org/research/grants/Against-Malaria-Foundation-ITN-Campaigns-in-DRC-in-2027-2029-May-2026)
 
 ## Signed five, as scheduled on 2 December 2026
 
@@ -18,7 +18,7 @@ Kwango’s June 2029 entry is three months earlier than the 24-month anniversary
 
 ## Four Ituri zones change the interpretation
 
-AMF lists 605,100 nets in four zones for October–November 2026. SANRU identifies Bunia, Mongbwalu, Nyankunde and Rwampara in its report of the 16 October launch. Both July campaign pages include all four, within lists covering all 36 zones. Treat July 2027 coverage as an operational question. If these four receive their planned July 2027 distribution, the July 2029 interval is 24 months since that distribution, with an additional round about 8–9 months before the July 2027 baseline. If they receive only the 2026 distribution before July 2029, the interval is about 32–33 months for them. The other 32 zones contribute 4,003,150 planned nets in July 2029 and have a 24-month calendar pair. PNLP can link the emergency delivery returns and July 2027 microplans by zone, then use actual receipt dates when available. [AMF emergency phase](https://www.againstmalaria.com/Distribution1.aspx?ProposalID=275) · [SANRU launch report](https://sanru-frontend.vercel.app/actualites/106/%3Aslug) · [AMF July 2027](https://www.againstmalaria.com/Distribution1.aspx?ProposalID=302) · [AMF July 2029](https://www.againstmalaria.com/Distribution1.aspx?ProposalID=323)
+AMF lists 605,100 nets in four zones for October–November 2026. SANRU identifies Bunia, Mongbwalu, Nyankunde and Rwampara in its report of the 16 October launch. Both July campaign pages include all four, within lists covering all 36 zones. Treat July 2027 coverage as an operational question. If these four receive their planned July 2027 distribution, the July 2029 interval is 24 months since that distribution, with an additional round about 8–9 months before the July 2027 baseline. If they receive only the 2026 distribution before July 2029, the interval is about 32–33 months for them. The other 32 zones contribute 4,003,150 planned nets in July 2029 and have a 24-month calendar pair. PNLP can link the emergency delivery returns and July 2027 microplans by zone, then use actual receipt dates when available. [AMF emergency phase](https://www.againstmalaria.com/Distribution1.aspx?ProposalID=275) · [SANRU launch report](https://www.sanru.org/actualites/106/ituri-le-gouverneur-militaire-lance-la-deuxieme-phase-de-lamma-avec-lappui-de-sanru) · [AMF July 2027](https://www.againstmalaria.com/Distribution1.aspx?ProposalID=302) · [AMF July 2029](https://www.againstmalaria.com/Distribution1.aspx?ProposalID=323)
 
 | Emergency zone | July 2027 planned nets | July 2029 planned nets |
 |---|---:|---:|
@@ -49,27 +49,26 @@ Initial 2029  331 325 324 326 320 338 322 321
 Repeat 2029   327 328 323 336 330
 ```
 
-The CSV in `b-drc-repeat-net-campaigns/matched-zone-rows` retains the observed quantities, month labels and original page IDs. Copy its CSV block to zone_rows.csv. The following Python reproduces the principal subtotal checks. Recheck the linked pages before using the worksheet operationally because dates and quantities may change.
+I compared my extract with the lead’s published CSV using both proposal IDs, zone name, both months and both quantities as a compound key. The two extracts contained 116 records each. All 116 matched, including the 105 signed pairs and 11 Bas Uele comparison pairs. The following check runs directly on the accompanying `matched-zones.csv`. Recheck the source pages before using the worksheet operationally because dates and quantities can change.
 
 ```python
 import csv
 from collections import Counter
-from datetime import datetime
 
-with open("zone_rows.csv", newline="", encoding="utf-8") as source:
+with open("matched-zones.csv", newline="", encoding="utf-8") as source:
     rows = list(csv.DictReader(source))
-signed = [r for r in rows if r["province"] != "Bas Uele"]
-assert len({(r["province"], r["zone"]) for r in signed}) == len(signed) == 105
+signed = [r for r in rows if r["project24"] == "yes"]
+assert len({(r["province"], r["health_zone"]) for r in signed}) == len(signed) == 105
 def later(group):
     return sum(int(r["later_nets"]) for r in group)
 def month_index(date):
-    d = datetime.strptime(date, "%b %y")
-    return 12 * d.year + d.month
-gaps = Counter(month_index(r["later_month"]) - month_index(r["first_month"]) for r in signed)
+    year, month = map(int, date.split("-"))
+    return 12 * year + month
+gaps = Counter(month_index(r["later_month"]) - month_index(r["earlier_month"]) for r in signed)
 assert gaps == {21: 14, 23: 26, 24: 65}
-emergency = {"Bunia ZdS", "Mongbwalu ZdS", "Nyankunde ZdS", "Rwampara ZdS"}
-four = [r for r in signed if r["province"] == "Ituri" and r["zone"] in emergency]
-assert sum(int(r["first_nets"]) for r in four) == 763450
+emergency = {"Bunia", "Mongbwalu", "Nyankunde", "Rwampara"}
+four = [r for r in signed if r["province"] == "Ituri" and r["health_zone"] in emergency]
+assert sum(int(r["earlier_nets"]) for r in four) == 763450
 assert (later(signed), later(four), later(signed) - later(four)) == (15698150, 831800, 14866350)
 ```
 
