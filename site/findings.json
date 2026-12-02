@@ -29,6 +29,31 @@
       ]
     },
     {
+      "id": "england-overheating-same-trusts",
+      "new": "England’s recorded overheating rose 49.8% across the 195 NHS trust codes reporting counts in both years, close to the published national rise of 49.3%. Leaving out any one trust still leaves a rise of at least 684 occurrences. Trusts moving between zero and a positive count account for 688 of the matched increase of 1,158.",
+      "prior": "NHS England reported the national rise. Earlier work ranked trusts. The search found no published reconciliation for these years that also tested every single-trust omission. The interactive dashboard’s filters remain unverified.",
+      "prior_sources": [
+        {
+          "label": "NHS England’s annual data, report and dashboard",
+          "url": "https://digital.nhs.uk/data-and-information/publications/statistical/estates-returns-information-collection/summary-page-and-dataset-for-eric-2025-26"
+        },
+        {
+          "label": "Earlier trust rankings, p. 14",
+          "url": "https://roundourway.org/uploads/files/NHSOVERHEATING-RoundOurWayreport-June2023-FINAL.pdf#page=14"
+        }
+      ],
+      "matters": "The change in reporting trusts explains little of the increase in recorded ward or clinical-area days above 26°C. Comparable ward monitoring and patient exposure remain open for NHS England’s baseline review.",
+      "works": [
+        "000dbf16b7aa18b098f8f57f5fd5ac125986cce07dcee5c4283fbd2d4c872b8f"
+      ],
+      "page": "/results/england-overheating",
+      "tags": [
+        "health",
+        "england",
+        "heat"
+      ]
+    },
+    {
       "id": "permian-known-source-coverage",
       "new": "Across 13 flight days in the 2024 New Mexico Permian campaign, no day covered every summer 2021 source location in both intensive survey areas. On the day with the best coverage shared by both areas, May 17, footprints included 29 of 61 eastern locations and 29 of 32 western ones.",
       "prior": "The campaign study described repeat coverage of the two areas and estimated how long large methane releases lasted. EDF published earlier source locations and histories. We matched those earlier locations to each day’s flight footprints to count the sources a route comparison could observe.",
