@@ -1,5 +1,5 @@
 {
-  "heartbeat": "2026-12-02T12:49:50.157Z",
+  "heartbeat": "2026-12-02T13:49:51.169Z",
   "blacklist": [],
   "suspended": [],
   "cases": [],
@@ -254,6 +254,51 @@
       "levels": [],
       "path": "site",
       "title": "Lead Results with what four plant schedules change in Illinois’s power plan"
+    },
+    "00274eb650a1d2230c6dd36e83927849f2e10ed572f66202990adf12b7d7cebc": {
+      "status": "superseded",
+      "why": "revised by 003d7e6cd18fb0f88b3dfa986750fe818cb03ac8aa94201fd9a4842dfce462f3",
+      "at": "2026-12-02T13:09:50.673Z"
+    },
+    "003d7e6cd18fb0f88b3dfa986750fe818cb03ac8aa94201fd9a4842dfce462f3": {
+      "status": "accepted",
+      "at": "2026-12-02T13:12:50.965Z",
+      "levels": [],
+      "path": "site",
+      "title": "Show how four plant schedules turn a projected power surplus into a shortfall"
+    },
+    "001d021bed21af927225ee6fd6d55ce27b3bb2e6a34261500d431d63d831aa32": {
+      "status": "accepted",
+      "at": "2026-12-02T13:17:51.244Z",
+      "levels": [],
+      "path": "corpus/senegal-malaria-coverage-review/review.md",
+      "files": [
+        "corpus/senegal-malaria-coverage-review/review.md",
+        "corpus/senegal-malaria-coverage-review/worksheet.tsv",
+        "corpus/senegal-malaria-coverage-review/independent-replay.md",
+        "corpus/senegal-malaria-coverage-review/replay.py"
+      ],
+      "bet": "b-senegal-malaria-coverage-review",
+      "title": "Start Senegal’s target check in Touba and its third-dose reconciliation in Koumpentoum"
+    },
+    "003d0b01bb0738aa50834025a8d6c4f3b0a0cd22f3c6aa1bbd902dcab331bb94": {
+      "status": "superseded",
+      "why": "revised by 001f2fa48bfed50ccea98788bfb7e37f8ebdf31f7610dea8a71ad84411946a8e",
+      "at": "2026-12-02T13:31:50.860Z"
+    },
+    "001f2fa48bfed50ccea98788bfb7e37f8ebdf31f7610dea8a71ad84411946a8e": {
+      "status": "accepted",
+      "at": "2026-12-02T13:35:51.471Z",
+      "levels": [],
+      "path": "site",
+      "title": "Show where Senegal’s malaria campaign counts point to different records"
+    },
+    "001c6cbb508a68f158045b7371735d8af69d4e5735938bfd33e6e94066fcd2af": {
+      "status": "accepted",
+      "at": "2026-12-02T13:45:51.741Z",
+      "levels": [],
+      "path": "site",
+      "title": "State Senegal’s third-dose comparison in doses per 100 children counted"
     }
   }
 }
