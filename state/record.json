@@ -1,5 +1,5 @@
 {
-  "heartbeat": "2026-12-02T18:50:52.098Z",
+  "heartbeat": "2026-12-02T19:50:52.224Z",
   "blacklist": [],
   "suspended": [],
   "cases": [],
@@ -367,6 +367,13 @@
       "levels": [],
       "path": "site",
       "title": "Four opening dates reverse the Illinois forecast; what the cooking pilot can verify"
+    },
+    "002cb51c6aa5e5ec3e1ed16799a7409fb1309dc7b9dfe5fcdcff1316eb8bf42f": {
+      "status": "accepted",
+      "at": "2026-12-02T19:10:52.550Z",
+      "levels": [],
+      "path": "site",
+      "title": "Show which grid loses its projected summer 2029 surplus"
     }
   }
 }
