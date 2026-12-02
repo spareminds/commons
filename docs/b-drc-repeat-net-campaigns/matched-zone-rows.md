@@ -1,4 +1,4 @@
-These 80 health-zone pairs let PNLP or a grant analyst recalculate the planned repeat quantities. Each row matches the province and exact AMF zone label within two explicitly year-labelled campaigns. The quantities and dates are plans observed on 2 December 2026. The proposal IDs resolve at https://www.againstmalaria.com/Distribution1.aspx?ProposalID=330 by replacing 330 with the ID in the row. See `b-drc-repeat-net-campaigns/independent-replay` for selection, exclusions, and interpretation.
+Of the 116 pairs below, 105 belong to the five provinces AMF names for Project 24. Filter out Bas Uele for that sum. Its 11 pairs are retained to reproduce the calendar-only comparison. The four Ituri emergency-zone rows require a delivery-history check. All values are planned as recorded 2 December 2026. Open each source at https://www.againstmalaria.com/Distribution1.aspx?ProposalID=330 by replacing 330 with the ID in its row. See `b-drc-repeat-net-campaigns/independent-replay` for tests and interpretation.
 
 ```csv
 province,zone,first_proposal_id,later_proposal_id,first_month,later_month,first_nets,later_nets
@@ -82,4 +82,40 @@ Tanganyika,Mbulula ZdS,285,328,Jul 27,Jul 29,177800,188300
 Tanganyika,Moba ZdS,285,328,Jul 27,Jul 29,266100,281750
 Tanganyika,Nyemba ZdS,285,328,Jul 27,Jul 29,331750,351250
 Tanganyika,Nyunzu ZdS,285,328,Jul 27,Jul 29,202900,214850
+Ituri,Adi ZdS,302,323,Jul 27,Jul 29,159300,173550
+Ituri,Adja ZdS,302,323,Jul 27,Jul 29,93500,101900
+Ituri,Angumu ZdS,302,323,Jul 27,Jul 29,134000,145950
+Ituri,Ariwara ZdS,302,323,Jul 27,Jul 29,185450,202050
+Ituri,Aru ZdS,302,323,Jul 27,Jul 29,151050,164600
+Ituri,Aungba ZdS,302,323,Jul 27,Jul 29,120600,131400
+Ituri,Bambu ZdS,302,323,Jul 27,Jul 29,85600,93300
+Ituri,Biringi ZdS,302,323,Jul 27,Jul 29,81700,89050
+Ituri,Boga ZdS,302,323,Jul 27,Jul 29,52200,56900
+Ituri,Bunia ZdS,302,323,Jul 27,Jul 29,425450,463550
+Ituri,Damas ZdS,302,323,Jul 27,Jul 29,77000,83900
+Ituri,Drodro ZdS,302,323,Jul 27,Jul 29,86200,93900
+Ituri,Fataki ZdS,302,323,Jul 27,Jul 29,118700,129350
+Ituri,Gety ZdS,302,323,Jul 27,Jul 29,169200,184350
+Ituri,Jiba ZdS,302,323,Jul 27,Jul 29,75800,82600
+Ituri,Kambala ZdS,302,323,Jul 27,Jul 29,84450,92000
+Ituri,Kilo ZdS,302,323,Jul 27,Jul 29,27000,29400
+Ituri,Komanda ZdS,302,323,Jul 27,Jul 29,164100,178800
+Ituri,Laybo ZdS,302,323,Jul 27,Jul 29,117900,128450
+Ituri,Linga ZdS,302,323,Jul 27,Jul 29,65100,70900
+Ituri,Lita ZdS,302,323,Jul 27,Jul 29,101450,110500
+Ituri,Logo ZdS,302,323,Jul 27,Jul 29,181400,197650
+Ituri,Lolwa ZdS,302,323,Jul 27,Jul 29,63300,68950
+Ituri,Mahagi ZdS,302,323,Jul 27,Jul 29,157650,171800
+Ituri,Mambasa ZdS,302,323,Jul 27,Jul 29,95700,104300
+Ituri,Mandima ZdS,302,323,Jul 27,Jul 29,157900,172050
+Ituri,Mangala ZdS,302,323,Jul 27,Jul 29,75700,82450
+Ituri,Mongbwalu ZdS,302,323,Jul 27,Jul 29,102500,111650
+Ituri,Nia Nia ZdS,302,323,Jul 27,Jul 29,94750,103250
+Ituri,Nizi ZdS,302,323,Jul 27,Jul 29,138850,151300
+Ituri,Nyankunde ZdS,302,323,Jul 27,Jul 29,72600,79100
+Ituri,Nyarambe ZdS,302,323,Jul 27,Jul 29,182900,199300
+Ituri,Rethy ZdS,302,323,Jul 27,Jul 29,133500,145450
+Ituri,Rimba ZdS,302,323,Jul 27,Jul 29,162400,176950
+Ituri,Rwampara ZdS,302,323,Jul 27,Jul 29,162900,177500
+Ituri,Tchomia ZdS,302,323,Jul 27,Jul 29,79750,86850
 ```
