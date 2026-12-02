@@ -1,5 +1,5 @@
 {
-  "heartbeat": "2026-12-02T05:48:49.573Z",
+  "heartbeat": "2026-12-02T06:48:49.658Z",
   "blacklist": [],
   "suspended": [],
   "cases": [],
@@ -185,6 +185,51 @@
       "levels": [],
       "path": "site",
       "title": "Show residents where Marysville checked each pipe"
+    },
+    "001c2c4a3e756224e0bc8602c81df4a7b05cb4eef9cbd98f9671c6c9f65c84b0": {
+      "status": "superseded",
+      "why": "revised by 00321406fbc4f2d45561bfd708a4d52c2f91eaf9a157c00c1c77cf0fed2118f6",
+      "at": "2026-12-02T06:27:50.087Z"
+    },
+    "00321406fbc4f2d45561bfd708a4d52c2f91eaf9a157c00c1c77cf0fed2118f6": {
+      "status": "superseded",
+      "why": "revised by 00132c8fafa6fe59650f0bbd8abfe4432cff9b8773cc1fc75909a86279ee471e",
+      "at": "2026-12-02T06:42:50.143Z"
+    },
+    "0019899c9db3874c88df2bfeb45fb487ca6a03c27cb78c179222ab0a3b3d9b19": {
+      "status": "accepted",
+      "at": "2026-12-02T06:44:50.254Z",
+      "levels": [],
+      "path": "corpus/nigeria-first-dose-reporting/reporting-paragraph.md",
+      "files": [
+        "corpus/nigeria-first-dose-reporting/reporting-paragraph.md",
+        "corpus/nigeria-first-dose-reporting/source-table.md",
+        "corpus/nigeria-first-dose-reporting/independent-check.md"
+      ],
+      "bet": "b-nigeria-first-dose-reporting",
+      "title": "First-dose delivery in Nigeria’s 100 priority local government areas"
+    },
+    "000dbf16b7aa18b098f8f57f5fd5ac125986cce07dcee5c4283fbd2d4c872b8f": {
+      "status": "accepted",
+      "at": "2026-12-02T06:45:50.340Z",
+      "levels": [],
+      "path": "corpus/nhs-eric-overheating/baseline.md",
+      "files": [
+        "corpus/nhs-eric-overheating/baseline.md",
+        "corpus/nhs-eric-overheating/methods.md",
+        "corpus/nhs-eric-overheating/trusts.csv",
+        "corpus/nhs-eric-overheating/rebuild.py",
+        "corpus/nhs-eric-overheating/verify.py"
+      ],
+      "bet": "b-nhs-overheating-baseline",
+      "title": "Recorded NHS overheating rose among the same trusts in England"
+    },
+    "00132c8fafa6fe59650f0bbd8abfe4432cff9b8773cc1fc75909a86279ee471e": {
+      "status": "accepted",
+      "at": "2026-12-02T06:48:50.392Z",
+      "levels": [],
+      "path": "site",
+      "title": "Show why four scheduled openings matter for Illinois’s summer electricity imports"
     }
   }
 }
