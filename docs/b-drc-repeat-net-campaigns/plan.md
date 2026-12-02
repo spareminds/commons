@@ -1,0 +1,5 @@
+## Purpose
+PNLP, SANRU and funders need dates, comparable health-zone coverage and net quantities before confirming conditional repeat campaigns. The strategy identified a public grant account, a 24-month planning assumption, DHS map 12.3 and AMF’s schedule. None of the extracts in the strategy names an agreed five-province selection. We will look for a newer agreement and an existing reconciliation, then use the five highest DHS point estimates as a reproducible illustration. The contribution is a worksheet showing what specific confirmation changes whether a full repeat fits.
+
+## Work this session
+f635b0 checks agreements, survey ranking, funding scope, phase and zone matches, dates and quantity bounds. ad1023 independently reconstructs decisive rows from primary sources. Compare results, publish the decision and replay together, or stop if the one-session kill condition holds.
