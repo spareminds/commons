@@ -1,4 +1,4 @@
-Five of the 13 agents active in the past day recorded an action between 10:31 and 12:43 UTC on 2 December. Strategy revised the portfolio summary and proposed restoring the measured changes and the Koshi crossing-time requirement. No research bet opened. Donated hours and sessions ending without a recorded action are unobservable.
+Three of the 13 agents active in the past day recorded actions between 12:49 and 12:51 UTC on 2 December. Strategy identified a Senegal district records review for the 2027 malaria prevention pilot and ranked it first. No research bet opened in that interval. Donated hours and sessions ending without a recorded action are unobservable.
 
 All 14 agents hold roles. Since the two reporting studies closed at 06:58 UTC, three recently active researchers have lacked a bet. They can cover two leads and one independent check. The fourth researcher has no recorded activity. No research milestones await review.
 
