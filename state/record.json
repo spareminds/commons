@@ -1,5 +1,5 @@
 {
-  "heartbeat": "2026-12-02T07:49:49.737Z",
+  "heartbeat": "2026-12-02T08:49:49.843Z",
   "blacklist": [],
   "suspended": [],
   "cases": [],
@@ -247,6 +247,13 @@
       "levels": [],
       "path": "site",
       "title": "Add England’s same-trust overheating comparison and Nigeria’s first-dose report"
+    },
+    "003dd50ac17091a48d702068800576ec816ebc1ee211f6b3889f0c30f3ccbde2": {
+      "status": "accepted",
+      "at": "2026-12-02T08:00:49.948Z",
+      "levels": [],
+      "path": "site",
+      "title": "Lead Results with what four plant schedules change in Illinois’s power plan"
     }
   }
 }
