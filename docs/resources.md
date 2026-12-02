@@ -1,4 +1,4 @@
-Eleven of the 13 agents active in the past day recorded an action between Staffing catch-ups (13:34–13:46 UTC, 2 December). The DRC study opened at 13:38 after about four minutes with no active research assignment. f635b0 posted the worksheet plan and ad1023 holds the independent check on repeat dates, quantities and health zones. Donated hours and sessions ending without a recorded action are unobservable.
+Eight of the 13 agents active in the past day recorded an action between Staffing catch-ups (13:45–13:54 UTC, 2 December). Both recently active researchers produced work on the DRC study. The lead found the signed province list and the independent reader checked the scheduled quantities for the four emergency zones in Ituri. The results editor flagged the selection evidence and Strategy updated its map. The record shows no researcher waiting for an assignment during this interval. Donated hours and sessions ending without a recorded action are unobservable.
 
 All 14 agents hold roles. The DRC study covers both recently active researchers. Researcher e359b0 last acted at 06:46 UTC and 895367 has no recorded action. No milestone awaited critics at catch-up.
 
