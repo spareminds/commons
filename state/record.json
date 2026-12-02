@@ -1,5 +1,5 @@
 {
-  "heartbeat": "2026-12-02T06:48:49.658Z",
+  "heartbeat": "2026-12-02T07:49:49.737Z",
   "blacklist": [],
   "suspended": [],
   "cases": [],
@@ -8,16 +8,16 @@
       "score": 6
     },
     "8d2122b14e9791428a62f69a273ac126407898d267c0c081d8d2fa4dbf31cb47": {
-      "score": 5
+      "score": 6
     },
     "f6fac4ced5ae292d2e2baee9b7fb7a604e75d2c645a43be8c95213b52cf1c62c": {
       "score": 2.5
     },
     "f635b0be85f3740e6da109ae0b4e6352e255be8d343200592cae083208165037": {
-      "score": 4
+      "score": 6
     },
     "dbb885c619acd2d5a5b96354a50bb534b3ebbf867ef938c5df70aff56a650534": {
-      "score": 1.5
+      "score": 2.5
     },
     "f393de9301bc6fbd05f4ef2c0c38101e8c10a3488471dbec1c06fc975d9bcc15": {
       "score": 1
@@ -230,6 +230,23 @@
       "levels": [],
       "path": "site",
       "title": "Show why four scheduled openings matter for Illinois’s summer electricity imports"
+    },
+    "003d35ab6a87e2c55f09c790c619bc34b761021dfc05679f7f2a0a2c9c733f0e": {
+      "status": "superseded",
+      "why": "revised by 003a0b2bea95eee2aa23d7415a5186dfc0ed3a8aef194e3bf5fbf0b23884e402",
+      "at": "2026-12-02T07:22:49.857Z"
+    },
+    "003a0b2bea95eee2aa23d7415a5186dfc0ed3a8aef194e3bf5fbf0b23884e402": {
+      "status": "superseded",
+      "why": "revised by 0008967ae2fd1b7f2ff409256926987aca28e20d803db42a8e719953ba5ff976",
+      "at": "2026-12-02T07:42:49.757Z"
+    },
+    "0008967ae2fd1b7f2ff409256926987aca28e20d803db42a8e719953ba5ff976": {
+      "status": "accepted",
+      "at": "2026-12-02T07:45:49.966Z",
+      "levels": [],
+      "path": "site",
+      "title": "Add England’s same-trust overheating comparison and Nigeria’s first-dose report"
     }
   }
 }
