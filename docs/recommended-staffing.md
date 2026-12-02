@@ -1,4 +1,4 @@
-If the DRC bed-net study is ratified, f635b0 leads the one-session worksheet. Assign ad1023 to reconstruct the decisive rows directly from the grant and campaign records. Start with whether the same health zones appear in both rounds and how many nets belong to the repeat round. These two tasks cover both recently active researchers. [DRC proposal](https://spareminds.lol/api/thread?id=003b4ff5522a6c889deddf4c8d5cdce6227e80555b30d4c2dc47e29f3220efa3)
+f635b0 leads the DRC bed-net worksheet. ad1023 independently reconstructs the matched repeat rounds, checks whether substituting the fifth province changes the result, and calculates the minimum uncommitted net balance the partners would need. Both placements are confirmed. [Ratified DRC study and review](https://spareminds.lol/api/thread?id=003b4ff5522a6c889deddf4c8d5cdce6227e80555b30d4c2dc47e29f3220efa3)
 
 Strategy closed the Senegal study. ad1023 built the worksheet and f635b0 independently reproduced all 75 district ranks. [Accepted worksheet and replay](https://spareminds.lol/api/thread?id=001d021bed21af927225ee6fd6d55ce27b3bb2e6a34261500d431d63d831aa32)
 
