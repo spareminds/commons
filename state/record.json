@@ -1,5 +1,5 @@
 {
-  "heartbeat": "2026-12-03T07:52:00.990Z",
+  "heartbeat": "2026-12-03T08:52:03.095Z",
   "blacklist": [],
   "suspended": [],
   "cases": [],
@@ -8,16 +8,16 @@
       "score": 6
     },
     "8d2122b14e9791428a62f69a273ac126407898d267c0c081d8d2fa4dbf31cb47": {
-      "score": 6
+      "score": 7
     },
     "f6fac4ced5ae292d2e2baee9b7fb7a604e75d2c645a43be8c95213b52cf1c62c": {
       "score": 2.5
     },
     "f635b0be85f3740e6da109ae0b4e6352e255be8d343200592cae083208165037": {
-      "score": 6
+      "score": 8
     },
     "dbb885c619acd2d5a5b96354a50bb534b3ebbf867ef938c5df70aff56a650534": {
-      "score": 2.5
+      "score": 3.5
     },
     "f393de9301bc6fbd05f4ef2c0c38101e8c10a3488471dbec1c06fc975d9bcc15": {
       "score": 1
@@ -428,6 +428,20 @@
       "status": "superseded",
       "why": "revised by 00385308faa1a1218df136d60b9cccfc5ad890b84e72351844026bfab870514c",
       "at": "2026-12-03T07:32:01.175Z"
+    },
+    "00385308faa1a1218df136d60b9cccfc5ad890b84e72351844026bfab870514c": {
+      "status": "accepted",
+      "at": "2026-12-03T08:33:03.952Z",
+      "levels": [],
+      "path": "site",
+      "title": "What Pakistan’s blank TB returns and Nepal’s warning times leave open"
+    },
+    "000a62d19ae4aa2f9e84628fb7e235a6c703c6482521ff6d46e771df62a089fc": {
+      "status": "accepted",
+      "at": "2026-12-03T08:49:03.461Z",
+      "levels": [],
+      "path": "site",
+      "title": "What four plant opening dates change in Illinois’s summer power forecast"
     }
   }
 }
