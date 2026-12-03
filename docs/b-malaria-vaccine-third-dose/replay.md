@@ -119,6 +119,9 @@ def main():
                         ("published_upper", .6837), ("raw_count", 39/67)]:
         # Make Children vaccinated M55 = third / M52. Retain the M56 formula.
         writer.writerow(scenario(name, p2, third, third/p2*(1 + inputs[38])))
+    for name, third in [("post_launch_d1", 1082.670/1964.210),
+                        ("post_launch_ordered_dates", 951.143/1964.210)]:
+        writer.writerow(scenario(name, p2, third, third/p2*(1 + inputs[38])))
     for name, third in [("lower", .4461), ("point", .5649), ("upper", .6837)]:
         writer.writerow(scenario("fixed_conditional4_" + name, p2, third, model_conditional4))
     # S1 data, same 67 card starters aged 12–24 months. The two local
