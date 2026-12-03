@@ -234,6 +234,31 @@
         "gravity",
         "astronomy"
       ]
+    },
+    {
+      "id": "cameroon-malaria-third-dose",
+      "new": "With about 1.85 million doses purchased, substituting the two-district estimate of 56.49% for GiveWell’s Cameroon third-dose forecast of 57.32% changes projected under-five malaria deaths averted from 1,536 to 1,524. The local sampling interval’s endpoints give 1,340 and 1,679 in the same model.",
+      "prior": "The district survey published completion among documented starters. GiveWell modeled return visits among children who would start because of its grant. A search of the workbook, grant rationale, district study and rollout evaluations found no earlier fixed-purchase calculation combining the two.",
+      "prior_sources": [
+        {
+          "label": "District survey",
+          "url": "https://doi.org/10.1371/journal.pgph.0005304"
+        },
+        {
+          "label": "Grant and model",
+          "url": "https://www.givewell.org/research/grants/Gavi-Malaria-vaccine-procurement-November-2026"
+        }
+      ],
+      "matters": "Return visits affect both the protection children receive and how many can start from a fixed supply. The local estimate offers little reason on its own to revise Cameroon’s forecast. How often newly reached children return is still unknown.",
+      "works": [
+        "002838c6ed924ae27fa24b678cc0bafc45c4099fd660c68dc1badf17fbb45c7c"
+      ],
+      "page": "/results/cameroon-malaria-vaccine",
+      "tags": [
+        "health",
+        "malaria",
+        "vaccination"
+      ]
     }
   ]
 }
