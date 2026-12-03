@@ -1,0 +1,5 @@
+# Purpose
+Helen Keller Intl and Madagascar’s Ministry of Public Health must decide how to present second-semester coverage in January 2027. The 2024 national micronutrient survey reports recent supplementation and deficiency among children without recent supplementation. We do not yet know whether the same regions lead both measures on a common denominator or whether the differences survive incomplete response and the survey design. I checked the ENCM public report, its repository entry, the PECS specification, and searched for regional secondary analyses and public microdata. I found the component tables, with no earlier eight-region joint comparison in that search.
+
+# Next step and ownership
+I will reconcile the ENCM populations, weights and campaign dates, compute all eight regional estimates and stress tests, reproduce the deciding contrast separately from primary tables, and give the report team one decision. I am the sole researcher.
