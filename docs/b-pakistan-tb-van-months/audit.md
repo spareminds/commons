@@ -2,20 +2,25 @@
 Usage: python audit.py workbook.xlsx output_directory
 Input: Figshare v1, file 64732035. Outputs: months.csv and team-months.csv.
 """
+import argparse
 import csv
 import hashlib
 import itertools
 import math
 import random
 import statistics
-import sys
 from collections import defaultdict
 from datetime import date
 from pathlib import Path
 
 from openpyxl import load_workbook
 
-source, output = map(Path, sys.argv[1:])
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("source", type=Path)
+parser.add_argument("output", type=Path)
+parser.add_argument("--literal-ids", action="store_true", help="Treat the two case variants as separate teams")
+args = parser.parse_args()
+source, output = args.source, args.output
 output.mkdir(parents=True, exist_ok=True)
 # Figshare raw MD5 b8642e1011aa80d631db6aabf5af3164. Some sandboxes repack XLSX.
 # Check parsed source columns below so compression has no effect.
@@ -48,9 +53,16 @@ for arm in ("Control", "ITT"):
 assert len(included) == 3936
 assert len({r[6].strip().casefold() for r in included}) == 68
 assert len({r[2] for r in included}) == 30
-teams = sorted({r[2].upper() for r in included})
-assert len(teams) == 29
-teams.append("UNLINKED")
+def team_id(raw):
+    return raw if args.literal_ids else raw.upper()
+
+teams = sorted({team_id(r[2]) for r in included})
+if args.literal_ids:
+    extra_position = "jv-4803"
+else:
+    assert len(teams) == 29
+    extra_position = "UNLINKED"
+    teams.append(extra_position)
 
 calendar = sorted({f"2023-{m:02}" for m in range(8, 13)} |
                   {f"2024-{m:02}" for m in range(1, 10)})
@@ -61,8 +73,8 @@ cells = defaultdict(list)
 for d, _, team, label, cases, attendees, district in included:
     month = d.strftime("%Y-%m")
     assert month in active and label in ("Control", "ITT") and isinstance(cases, int)
-    cells[team.upper(), month].append((label, cases))
-assert sum(bool(g) for g in cells.values()) == 332
+    cells[team_id(team), month].append((label, cases))
+assert sum(bool(g) for g in cells.values()) == (334 if args.literal_ids else 332)
 
 def records_at(team, i):
     return cells.get((team, active[i]), ())
@@ -107,7 +119,7 @@ schedules = list(allocate({}, [0, 0] + [3] * 10))
 assert len(schedules) == 3
 for schedule in schedules:
     print("Possible crossovers", {v: active[schedule[v]] for v in
-          ("JV-3896", "JV-4803", "UNLINKED", "RIS-1685")})
+          ("JV-3896", "JV-4803", extra_position, "RIS-1685")})
 
 def outcomes(group):
     return (len(group), sum(cases for label, cases in group))
@@ -163,11 +175,14 @@ def rates(schedule, metric, omit=None, present_only=False, periods=mixed):
 def difference(pair):
     return pair[1] - pair[0]
 
+def jackknife_interval(delta, estimates):
+    center = statistics.mean(estimates)
+    se = math.sqrt(29 / 30 * sum((x - center)**2 for x in estimates))
+    return delta - 2.045229642 * se, delta + 2.045229642 * se
+
 def jackknife(schedule, metric):
     estimates = [difference(rates(schedule, metric, omit=v)) for v in teams]
-    se = math.sqrt(29 / 30 * sum((x - statistics.mean(estimates))**2 for x in estimates))
-    delta = difference(rates(schedule, metric))
-    return delta - 2.045229642 * se, delta + 2.045229642 * se
+    return jackknife_interval(difference(rates(schedule, metric)), estimates)
 
 # Conditional sharp-null randomization check under uniformly randomized triples.
 # The statistic is a sum of team contributions. The entire trajectory moves
@@ -212,3 +227,25 @@ for metric, name in enumerate(("camps", "B+")):
     cap = max(outcomes(g)[metric] for g in cells.values())
     print("If each absent month is capped at observed max", cap, "bounds",
           delta - coefficients[0] * cap, delta + coefficients[1] * cap)
+
+# First and later active months after assignment. In November and February-August
+# all three groups exist contemporaneously. Use the same eight calendar months.
+def stage_effect(schedule, first_month, omit=None):
+    contrasts = []
+    for i in mixed[1:]:
+        current = [v for v in teams if v != omit]
+        controls = [v for v in current if schedule[v] > i]
+        if first_month:
+            exposed = [v for v in current if schedule[v] == i]
+        else:
+            exposed = [v for v in current if schedule[v] < i]
+        ref = statistics.mean(outcomes(records_at(v, i))[1] for v in controls)
+        new = statistics.mean(outcomes(records_at(v, i))[1] for v in exposed)
+        contrasts.append(new - ref)
+    return statistics.mean(contrasts)
+
+for stage in (True, False):
+    for sched in schedules:
+        delta = stage_effect(sched, stage)
+        deleted = [stage_effect(sched, stage, omit=v) for v in teams]
+        print("First month" if stage else "Later months", delta, jackknife_interval(delta, deleted))
