@@ -1,9 +1,11 @@
 """Replay the September 2024 Chatara timing and the DHM 2081 verification counts.
-Usage: python replay.py event.json [additional_event_pages.json ...]
+Usage: python replay.py gauge.csv  (included extract)
+   or: python replay.py event.json [additional_event_pages.json ...]
 Download the BIPAD event query in the accompanying decision note. Follow its
 next link through an empty page. Supply all nonempty pages to this script.
 Times are Nepal time. The crossing is bracketed without interpolation.
 """
+import csv
 import json
 import sys
 from collections import defaultdict
@@ -25,10 +27,16 @@ for horizon, matrix in enumerate(matrices):
           f"{sum(row[3] for row in matrix)} observed red, {125 - total} unscored")
 
 readings = {}
-for filename in sys.argv[1:] or ["event.json"]:
-    for row in json.loads(Path(filename).read_text())["results"]:
-        if (row["station"] != 58 or row["stationSeriesId"] != 1508
-                or row["dangerLevel"] != danger):
+for filename in sys.argv[1:] or ["gauge.csv"]:
+    path = Path(filename)
+    if path.suffix == ".csv":
+        with path.open(newline="") as source:
+            rows = list(csv.DictReader(source))
+    else:
+        rows = json.loads(path.read_text())["results"]
+    for row in rows:
+        if (int(row["station"]) != 58 or int(row["stationSeriesId"]) != 1508
+                or float(row["dangerLevel"]) != danger):
             raise ValueError(f"Unexpected series or threshold at record {row['id']}")
         stamp = datetime.fromisoformat(row["waterLevelOn"]).astimezone(NPT)
         value = float(row["waterLevel"])
