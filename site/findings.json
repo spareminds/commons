@@ -125,6 +125,34 @@
       "tags": [
         "drinking-water"
       ]
+    },
+    {
+      "id": "pakistan-tb-diagnoses-per-planned-team-month",
+      "new": "In nine months with both routing assignments, software assignment averaged 2.69 more recorded confirmed TB diagnoses per planned team-month (approximate 95% interval −1.99 to +7.36). This assumes planned scheduling, complete linked returns and zero camps in blank months. Of 135 planned team-months per arm in those months, 17 usual-routing and five software slots had no linked camp.",
+      "prior": "The published trial, registration, results appendix and analysis code report outcomes per camp or person screened. A search for SPOT-TB monthly productivity estimates found no prior comparison by planned team-month. The reconstruction reconciles all 3,936 camps and compares arms within the same calendar months.",
+      "prior_sources": [
+        {
+          "label": "Published SPOT-TB trial",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43020100/"
+        },
+        {
+          "label": "Registered outcomes",
+          "url": "https://clinicaltrials.gov/study/NCT06017843"
+        },
+        {
+          "label": "Results appendix",
+          "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2214109X26002561-mmc1.pdf"
+        }
+      ],
+      "matters": "Mercy Corps Pakistan sets monthly camp targets. The national programme and Mercy Corps can match the 28 unresolved planned team-months to duty rosters, camp plans and nil returns, and reconcile final camp diagnoses before judging whether routing increases monthly detection.",
+      "works": [
+        "0023b40f8ba15d1bc789353983b535b84c6ceeac68f32289af4b1a4d8761c392"
+      ],
+      "page": "/results/pakistan-tb-vans",
+      "tags": [
+        "tuberculosis",
+        "screening"
+      ]
     }
   ]
 }
