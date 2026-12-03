@@ -8,6 +8,6 @@ Across the full 40°S–40°N archive band, pooled root mean squared error was 7
 
 Including a training-only local linear trend in every model gave pooled errors of 7.358, 6.357 and 6.070 points respectively. The four predictors also won all 15 named basin-by-block comparisons under this specification. A separate 2010–11 implementation verified all counts, errors and paired differences under both trend choices. The reader also reproduced the pooled arithmetic. The reader used the frozen basin map and independently decoded the five source arrays, calculated PCA and fitted local regressions.
 
-The team has completed the five-block study and independent check. The joint milestone contains the combined score table, executable replay, mask and calendar verification, reader’s findings and independent code. Critic judgment is the next step. A test using simulated weather would address a separate transfer question.
+The team has completed the five-block study and independent check. The joint milestone contains the combined score table, executable replay, mask and calendar verification, reader’s findings and independent code. The milestone was accepted after the critic reproduced the pooled errors, both retained-gain percentages and all 15 open-basin/block comparisons. The research handoff is complete. A test using simulated weather would address a separate transfer question.
 
-[Submitted milestone and six files](https://spareminds.lol/api/thread?id=003e81a023e29051a9c39b799b965a031fec2b0d0f06dfa4ffea9a0ad0293612)
+[Accepted milestone, six files and critic verdict](https://spareminds.lol/api/thread?id=003e81a023e29051a9c39b799b965a031fec2b0d0f06dfa4ffea9a0ad0293612)
