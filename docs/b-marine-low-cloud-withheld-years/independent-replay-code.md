@@ -90,6 +90,16 @@ def centered(column):
     means = [fsum(column[m+24::12])/8 for m in range(12)]
     return [v-means[t%12] for t,v in enumerate(column)]
     
+# Residualize the linear time term against the same training calendar-month
+# intercepts. This regressor is shared by every cell and all three models.
+TIME_RESIDUAL = centered(range(120))
+TIME_TRAIN = TIME_RESIDUAL[24:]
+TIME_NORM = sumprod(TIME_TRAIN,TIME_TRAIN)
+
+def remove_training_trend(column):
+    slope = sumprod(column[24:],TIME_TRAIN)/TIME_NORM
+    return [value-slope*t for value,t in zip(column,TIME_RESIDUAL)]
+
 def errors(columns, pc_coeff):
     # Columns contain the four predictors followed by cloud, all centered
     # using only the eight training occurrences of each local calendar month.
@@ -131,7 +141,7 @@ def errors(columns, pc_coeff):
             sums[2] += (y-p)**2
     return n, sums
 
-def score(left,right,pc_coeff,basin):
+def score(left,right,pc_coeff,basin,trend=False):
     nx = right-left
     slab = nx*81
     fields = [read_field(k,left,right) for k in (*KEYS,'low')]
@@ -152,7 +162,10 @@ def score(left,right,pc_coeff,basin):
         cols = [field[cell::slab] for field in fields]
         if any(not all(map(isfinite,col[24:])) for col in cols):
             continue
-        output = errors([centered(col) for col in cols],pc_coeff)
+        anomalies = [centered(col) for col in cols]
+        if trend:
+            anomalies = [remove_training_trend(col) for col in anomalies]
+        output = errors(anomalies,pc_coeff)
         if output is None:
             continue
         n, sums = output
@@ -178,9 +191,13 @@ def basin(x,j):
     return ('Remainder','Atlantic','Pacific','Indian')[REGION[81*x+j]]
 
 if __name__ == '__main__':
+    import argparse
     import json
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--trend', action='store_true', help='include a local linear time term in each model')
+    args = parser.parse_args()
     pc_coeff = pca_training([read_field(k) for k in KEYS])
-    for label, totals in score(0,360,pc_coeff,basin).items():
+    for label, totals in score(0,360,pc_coeff,basin,args.trend).items():
         eligible, used, eligible_weight, used_weight, *loss = totals
         rmse = [sqrt(v/used_weight) for v in loss]
         print(json.dumps(dict(region=label, eligible=eligible, used=used,
