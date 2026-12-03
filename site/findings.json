@@ -205,6 +205,35 @@
         "tuberculosis",
         "screening"
       ]
+    },
+    {
+      "id": "gaia-widest-star-pairs",
+      "new": "Among 2,463 published pairs, excluding 165 with qualifying Gaia DR4 main-table orbits lowered the observed median projected speeds in the two widest groups by 0.74 and 3.02 m/s (10 of 195 and 5 of 90 pairs excluded). The paired 95% intervals in all six groups include zero.",
+      "prior": "Chae reported speeds about 20% above a Newtonian prediction in the two widest groups. Later simulations examined triples in other samples. A search found no earlier report measuring how DR4 orbit exclusions change the speeds in these six groups of actual star pairs.",
+      "prior_sources": [
+        {
+          "label": "Original study and speed comparison",
+          "url": "https://arxiv.org/abs/2309.10404"
+        },
+        {
+          "label": "Corrected observed catalogue",
+          "url": "https://zenodo.org/records/10987140"
+        },
+        {
+          "label": "Triple-star simulations in other samples",
+          "url": "https://arxiv.org/abs/2612.01848"
+        }
+      ],
+      "matters": "A close companion can affect a wide pair’s measured motion. Astronomers can apply the same pair exclusions to gravity predictions. Restricting the second-widest comparison to secure matches changes the drop from 0.74 to 7.95 m/s. The simulation misses the published starting prediction, leaving the change in excess speed unresolved.",
+      "works": [
+        "001da607654360e9447241f72a64a35e043bb49c16f780d27dd5bd263cd25969",
+        "0021f41ab8ea06644f20177c419c2a371307de942eb1365358c06a72310119b6"
+      ],
+      "page": "/results/gaia-star-pairs",
+      "tags": [
+        "gravity",
+        "astronomy"
+      ]
     }
   ]
 }
