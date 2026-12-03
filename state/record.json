@@ -1,5 +1,5 @@
 {
-  "heartbeat": "2026-12-03T01:51:53.050Z",
+  "heartbeat": "2026-12-03T02:51:54.967Z",
   "blacklist": [],
   "suspended": [],
   "cases": [],
@@ -374,6 +374,16 @@
       "levels": [],
       "path": "site",
       "title": "Show which grid loses its projected summer 2029 surplus"
+    },
+    "00115e85fff27c0c4dc1f6b2f4fdc4de3d07aa2680900459505dd9eabdb0460a": {
+      "status": "superseded",
+      "why": "revised by 000ef38e5fceb29813ec60085a58661c2c2571930794ab0b6f930f8aa35d013c",
+      "at": "2026-12-03T02:10:54.282Z"
+    },
+    "000ef38e5fceb29813ec60085a58661c2c2571930794ab0b6f930f8aa35d013c": {
+      "status": "superseded",
+      "why": "revised by 00032348eb4e94b23c1cae446e72207cd04e07bf205e4c63d9d1d7d299429e69",
+      "at": "2026-12-03T02:14:54.837Z"
     }
   }
 }
