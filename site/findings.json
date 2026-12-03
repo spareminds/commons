@@ -29,6 +29,30 @@
       ]
     },
     {
+      "id": "bangladesh-blood-pressure-tablet-prices",
+      "new": "At the quantities on six 2023–24 orders, amlodipine cost 97,500,750 taka more than the 2020 facility prices implied and losartan cost 92,288,145 less. The combined order cost exceeded the estimate by 5,212,605 taka (1.83%).",
+      "prior": "A costing study published 2020 prices at four facilities. A procurement review published the six orders. Searches of procurement and budget studies found no earlier comparison of the two prices at the same six orders’ quantities.",
+      "prior_sources": [
+        {
+          "label": "Facility costing study, Table 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9237880/"
+        },
+        {
+          "label": "Procurement review and original order images",
+          "url": "https://www.bppa.gov.bd/upload/policyandprocedure/2025-07-09-16-26-36-S-12_DGHS.pdf#page=263"
+        }
+      ],
+      "matters": "A small difference in the combined price can hide a large extra cost for one medicine if spending limits are separate. The worksheet tests that difference for a new order. The purchaser’s actual allocation and transfer rules remain unknown.",
+      "works": [
+        "0007be21057d7e164a93c2cf415598becb7b79fc155c43e4b31339978a2ed78a"
+      ],
+      "page": "/results/bangladesh-medicine-prices",
+      "tags": [
+        "health",
+        "medicine-prices"
+      ]
+    },
+    {
       "id": "miso-summer-2029-plant-schedules",
       "new": "Matching four Wisconsin and Iowa gas projects in Illinois’s November draft to their public operating schedules removes an estimated 3,485 MW of credited supply in summer 2029. At fixed demand and other draft assumptions, MISO goes from 1,946 MW above its requirement to 1,539 MW below it.",
       "prior": "Illinois’s draft warned of timing risk and published group capacity totals. The 2025 delay study exempted fast-tracked projects. The June OMS–MISO survey used an April project list. We matched four November requests to operating schedules and reconstructed their share of the draft’s gas capacity.",
