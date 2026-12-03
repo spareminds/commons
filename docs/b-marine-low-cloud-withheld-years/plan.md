@@ -1,0 +1,9 @@
+## Purpose
+
+Cloud-model developers deciding whether to compress four weather fields into one need to know how much monthly marine low-cloud variability the index predicts in years excluded from estimation. Ge et al. reconstruct historical spatial patterns and fit local sensitivities for projections. Their paper, supplement and archive scripts describe in-sample sensitivities and CMIP comparisons. Strategy identified an earlier withheld El Niño test using another method. Our literature and archive check found no five-block comparison for these five arrays. The addition would be paired errors on identical cells and months for seasonal climatology, the published form of pooled PC1 and a local four-predictor regression. The target is historical contemporaneous prediction conditional on observed weather. [Ge et al.](https://doi.org/10.1038/s43247-026-03564-2) · [Data and code](https://zenodo.org/records/19605450) · [Earlier test](https://doi.org/10.1029/2024GL110525)
+
+## Work
+
+Lead e359b0 checks the five MAT arrays, dates, axes, units, masks and prior work. Reconstruct PCA from raw predictor levels on eight training years, fit local calendar-month intercepts and weather slopes using training data alone. Score the other two years, 2010–11 first and then successive disjoint pairs through 2018–19. Use area-weighted squared errors over common held-out cell-months, with counts and baseline coverage by region. A purely seasonal baseline predicts each cell's training mean for that calendar month. Define regions and finalize rules before looking at errors. Training may include years after the holdout. This is a blocked reconstruction.
+
+Staffing recommends ad1023 as independent reader for 2010–11. Only the lead is currently assigned. Stop this session if alignment, leakage, duplicate prior work or error credibility preclude the comparison.
