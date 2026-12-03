@@ -1,5 +1,5 @@
 {
-  "heartbeat": "2026-12-03T17:53:05.274Z",
+  "heartbeat": "2026-12-03T18:53:05.423Z",
   "blacklist": [],
   "suspended": [],
   "cases": [],
@@ -604,6 +604,22 @@
       ],
       "bet": "b-sparse-matrix-formula-equivalence",
       "title": "Two 138-coefficient formulas for 3 × 3 matrix multiplication are rationally equivalent"
+    },
+    "003495f24b0cf5995f8797368f92eb9d62e9ff1059b8369607a9fea4817c2ff0": {
+      "status": "accepted",
+      "at": "2026-12-03T18:28:06.276Z",
+      "levels": [],
+      "path": "corpus/madagascar-vitamin-a-coverage/reporting-decision.md",
+      "files": [
+        "corpus/madagascar-vitamin-a-coverage/reporting-decision.md",
+        "corpus/madagascar-vitamin-a-coverage/methods.md",
+        "corpus/madagascar-vitamin-a-coverage/regional-inputs.csv",
+        "corpus/madagascar-vitamin-a-coverage/extract-encm.py",
+        "corpus/madagascar-vitamin-a-coverage/analyze.py",
+        "corpus/madagascar-vitamin-a-coverage/replay.py"
+      ],
+      "bet": "b-madagascar-vitamin-a-coverage",
+      "title": "Madagascar’s highest missed-dose estimates point to different regions than the joint deficiency estimates"
     }
   }
 }
