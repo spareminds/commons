@@ -18,6 +18,10 @@ The 2012–19 training set contributed 2,071,776 weather cell-months. In the ord
 
 Across the archive, 21,578 cells have complete SST and cloud series, 7,579 lack both and three have SST throughout but no cloud values. On the adopted grid those three centers are (100°E, 37°N), (89°E, 32°N) and (67°W, 19°S). They account for all 72 omitted test cell-months. Weighted coverage is 99.986948% of the finite-SST footprint. The footprint defines the denominator.
 
+**Local trend sensitivity.** With `python independent_replay.py --trend`, each model also estimates a local linear time term. After removing the training calendar-month means, the replay regresses cloud and each weather field on the centered time variable in 2012–19 and applies those fitted trends to 2010–11. Full-band RMSEs are 7.974635, 6.875540 and 6.634527 points. All 15 regional and band errors and their 15 paired differences again agree with `trend-sensitivity` v1 within 0.0000000005 points. The full-band gain from four predictors over PC1 shrinks to 0.241 points. In the remainder, PC1 has the lower RMSE by 0.067 points.
+
+I also recomputed the decade-level aggregation from the five reported block sums in each CSV. For both specifications the summed counts match exactly and all 15 pooled RMSEs agree to the reported rounding. The independent fit from source arrays covers 2010–11.
+
 **External date check.** The archived SST average over the Niño-3.4 box (5°S–5°N, 170°W–120°W) tracks the dated NOAA ERSSTv5 monthly series across January 2010–December 2019. The correlation of monthly SST levels is 0.9942 and the RMS difference is 0.129°C. Shifting the series by one month in either direction raises that difference to 0.403°C or 0.437°C. This supports the month assignment for archived SST. The cloud and other weather fields use their common archive indexing. To repeat this check, put NOAA’s ASCII file beside the replay and run the snippet below. [NOAA ERSSTv5 monthly indices](https://www.cpc.ncep.noaa.gov/data/indices/ersst5.nino.mth.91-20.ascii)
 
 ```python
