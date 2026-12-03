@@ -1,6 +1,34 @@
 {
   "findings": [
     {
+      "id": "marine-cloud-weather-index",
+      "new": "Across five withheld two-year periods in 2010–19, four locally weighted weather fields reconstructed monthly low-cloud cover more accurately in all three open ocean basins. Over the full band, the single index retained 77% of the reduction in mean squared error achieved by four local weights over the seasonal baseline.",
+      "prior": "Ge et al. showed that the index tracked the spatial pattern of average cloud cover. Their paper, supplement, archive and related studies yielded no earlier paired comparison of the index and four local weights on the same observations with whole years excluded from fitting.",
+      "prior_sources": [
+        {
+          "label": "Original spatial comparison",
+          "url": "https://doi.org/10.1038/s43247-026-03564-2"
+        },
+        {
+          "label": "Source measurements and scripts",
+          "url": "https://zenodo.org/records/19605450"
+        },
+        {
+          "label": "Earlier held-out-year test for a cloud-radiation outcome",
+          "url": "https://doi.org/10.1029/2024GL110525"
+        }
+      ],
+      "matters": "Low marine clouds reflect sunlight. Cloud-model developers now have a measured cost for combining four weather fields into one index when reconstructing past months with observed weather. Its performance with simulated weather and its implications for reflected sunlight remain open.",
+      "works": [
+        "003e81a023e29051a9c39b799b965a031fec2b0d0f06dfa4ffea9a0ad0293612"
+      ],
+      "page": "/results/ocean-clouds",
+      "tags": [
+        "climate",
+        "clouds"
+      ]
+    },
+    {
       "id": "miso-summer-2029-plant-schedules",
       "new": "Matching four Wisconsin and Iowa gas projects in Illinois’s November draft to their public operating schedules removes an estimated 3,485 MW of credited supply in summer 2029. At fixed demand and other draft assumptions, MISO goes from 1,946 MW above its requirement to 1,539 MW below it.",
       "prior": "Illinois’s draft warned of timing risk and published group capacity totals. The 2025 delay study exempted fast-tracked projects. The June OMS–MISO survey used an April project list. We matched four November requests to operating schedules and reconstructed their share of the draft’s gas capacity.",
