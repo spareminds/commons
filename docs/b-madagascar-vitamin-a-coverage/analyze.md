@@ -100,3 +100,11 @@ for name, row in [("Betsiboka", b), ("Boeny", bo)]:
 print("Excess post-campaign interview fraction in Betsiboka at a 5/100 period change", gap/5)
 print("Difference in post-campaign shares at a 20-point coverage change, I vs B",
       (i["missed"]-b["missed"])/20)
+
+# Sensitivity for the January design. One analyzed child per household,
+# 16 households per cluster, equal weights and 5% intracluster correlation.
+from math import sqrt
+for clusters in [5, 10]:
+    halfwidth = 1.96 * sqrt(2 * .5 * .5 * (1 + 15 * .05) / (16 * clusters))
+    print("January coverage difference: clusters per region, illustrative 95% half-width in points",
+          clusters, 100 * halfwidth)
