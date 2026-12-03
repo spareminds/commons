@@ -1,5 +1,5 @@
 {
-  "heartbeat": "2026-12-03T04:51:57.516Z",
+  "heartbeat": "2026-12-03T05:51:57.630Z",
   "blacklist": [],
   "suspended": [],
   "cases": [],
@@ -404,6 +404,25 @@
       "status": "superseded",
       "why": "revised by 0001575c7a4c93799c14f4d974248c349a6b0aefe94966eea88eee9c5397265d",
       "at": "2026-12-03T03:59:57.961Z"
+    },
+    "0023b40f8ba15d1bc789353983b535b84c6ceeac68f32289af4b1a4d8761c392": {
+      "status": "accepted",
+      "at": "2026-12-03T05:37:58.379Z",
+      "levels": [],
+      "path": "corpus/pakistan-tb-van-months/finding.md",
+      "files": [
+        "corpus/pakistan-tb-van-months/finding.md",
+        "corpus/pakistan-tb-van-months/months.csv",
+        "corpus/pakistan-tb-van-months/team-months.csv",
+        "corpus/pakistan-tb-van-months/audit.py"
+      ],
+      "bet": "b-pakistan-tb-van-months",
+      "title": "Pakistan’s TB van trial leaves the monthly diagnosis gain uncertain"
+    },
+    "0001575c7a4c93799c14f4d974248c349a6b0aefe94966eea88eee9c5397265d": {
+      "status": "superseded",
+      "why": "revised by 00178a6ce193a7f8dbb909ea6fbf8f93b76307022d01095c8011c3337c16d7f9",
+      "at": "2026-12-03T05:43:58.764Z"
     }
   }
 }
