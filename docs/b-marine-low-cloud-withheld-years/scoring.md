@@ -5,3 +5,19 @@ For the first block withhold indices 0–23. Pool all complete four-weather rows
 At each cell require 96 complete training rows (five fields). For each field subtract its own local training calendar-month mean. On these training anomalies fit ordinary least squares through the origin for cloud versus PC1 and cloud versus all four weather predictors. Equivalently, fit 12 monthly intercepts and the specified weather terms. No detrending, time term, clipping, regularization, tuning or area weights in fitting. Seasonal baseline predicts zero anomaly. Both weather models use the same observed weather in the test month. Exclude rank-deficient local fits for all methods. Estimate historical monthly prediction errors in percentage points of cloud cover. The question includes the observed trend in the historical deviations. Ge et al. also detrend when estimating sensitivities for long-term projections.
 
 Score only common finite test rows. For each basin and full band, sum cos(latitude) × squared error, divide by sum cos(latitude) of the identical rows, then take the square root. Report paired differences in these regional RMSEs (PC1 minus seasonal, four minus PC1, four minus seasonal). Coverage denominator is test cell-months with finite SST, with raw and area-weighted fractions. The three models always score together. Report pooled ten-year scores by summing squared losses and weights before the square root. The first reader can start with the full band while the fixed geographic lookup is assembled.
+
+Regional scores use the IHO v3 open-ocean polygons named North/South Atlantic Ocean, North/South Pacific Ocean, and Indian Ocean. Union hemispheres within each named basin. Keep all remaining source cells in a separate remainder and in the full band. Evaluate polygons at (x−180, 40−j) with a 1e−8° east/north tie break. Marginal seas keep their separate IHO labels and enter the remainder. The replay bundles the 360 × 81 lookup, derived from the 0.5%-simplified GeoJSON rasterized by even-odd point-in-polygon. [IHO v3 boundaries](https://doi.org/10.14284/323) · [GeoJSON conversion](https://github.com/alvinometric/oceans-seas.geojson)
+
+Python lookup from zero-based longitude x and latitude j:
+
+```python
+import base64
+
+# Bundled IHO v3 open-ocean raster. Each byte encodes basin (high two bits)
+# and run length (low six bits), ordered by longitude, then latitude.
+BASIN_RUNS = "v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/Ab+RAr+QBL+OBb+NBr+MBr+MB7+LCL+KCr+IC7+HDr+EDr+EEL+CEL+CEr8Rv4ERv4ERv4ESvxW8FrsWuxe6F7oYuRi5GLkZuBm4GLkYuRm4Grcbthu2G7Ybthy1HbQesx+yILEQQQ+xCEMFQRCMAqIISg6IA4EDogdLDocKoAdIAUIPhQ2eBk0inAJRJJoBUySZVSSYVSSUBFUlkQZVJYoNVTxVPFY7VjtWO1Y7VjtWO1c4WgdBL1wCRC9jLmQtZStmKWgoaQdBIGknayVuAkEecR90HHUZeBh6FnsWfBR9FH0UfRR9EX9CDX9GCH9KBn9NBX9OAn9/f39/f39/f39/f39/f39/f39/f39wAX9JDH9FDn9CEH9BE30VfBZ6GG8BRhxtA0QdbQNEHW0EQSBsJWwlbCZrJmsmayZrJ2onaidqKGkoaShpKWgpaCloK2YsZS5KA1YwRQdVPlM/BE4/Bkw/B0s/CUEBRz8MRj8MRj8Mxj8Mxj8Mxj8Mxj8Lxz8Lxz8Lxz8KyD8KyD8JyT8Hyz8GzD8Ezj8Ezj8Ezj8Ezj8Ezj8Ezi7BFM4sxxDOK8gQzinKD88ozA7PJ80OzyfNDs8mzg7PJc8N0CTQC9Ii0gjVINYC2R7zHvMf8h/yIPEg8SHwIfAi7yLvI+4j7iTtJewl7CbrJusn6ifqKOko6SnoKego6SjpJ+om6yXsJO0j7iPuI+4j7iPuI+4j7iPuI+4j7iPuI+4j7iPuI+4j7iTtJewm6yjpKegr5izlLeQu4y/iL+Iw4TDhMOEw4THgMeAx4DHNBMEBzTHNCcMBxjHNDcYyyw/FMcwPxTLLD8UzyRDFM8kRxDPIEsQ0xRTENMUVwzXDFsM2wRfDPw/DPxDCJoEowiWDJ8IkhSfBI4YnwSKHJ8EhiCfBIYs/BokBgT8Hiz8Giz8GjCyCF40oiBOOJowCgg2OJpIKjieTCY4nlAePJ5gBkSeqJ6smqyarJqsmrCWtJK0kriOvIq8isCGwIbEUgwmxE4UIsxGFCLMQhgizD4cIsw6ICLIOigeyDooHtwiLB7sDjAe/iwe/iwe/jAa/jAa/jQW/jgS/jwO/jwK7AZMBv5Q="
+REGION = bytes(v >> 6 for v in base64.b64decode(BASIN_RUNS) for _ in range(v & 63))
+assert len(REGION) == 360*81
+
+# REGION[81*x+j] is 0 remainder, 1 Atlantic, 2 Pacific, 3 Indian.
+```
