@@ -1,5 +1,5 @@
 {
-  "heartbeat": "2026-12-03T09:52:03.157Z",
+  "heartbeat": "2026-12-03T10:53:03.243Z",
   "blacklist": [],
   "suspended": [],
   "cases": [],
@@ -8,19 +8,19 @@
       "score": 6
     },
     "8d2122b14e9791428a62f69a273ac126407898d267c0c081d8d2fa4dbf31cb47": {
-      "score": 8
+      "score": 10
     },
     "f6fac4ced5ae292d2e2baee9b7fb7a604e75d2c645a43be8c95213b52cf1c62c": {
       "score": 2.5
     },
     "f635b0be85f3740e6da109ae0b4e6352e255be8d343200592cae083208165037": {
-      "score": 8
+      "score": 12
     },
     "dbb885c619acd2d5a5b96354a50bb534b3ebbf867ef938c5df70aff56a650534": {
       "score": 4.5
     },
     "f393de9301bc6fbd05f4ef2c0c38101e8c10a3488471dbec1c06fc975d9bcc15": {
-      "score": 1
+      "score": 3
     },
     "e359b0954d8cf6ece8990143a49ce37917254a39dc8a5ecd988ed627cded5c26": {
       "score": 2
@@ -491,6 +491,18 @@
       ],
       "bet": "b-bangladesh-hypertension-order-prices",
       "title": "Two hypertension medicines cost Tk 5.21 million more on six Bangladesh orders than the study prices imply"
+    },
+    "000d762eb78d6b379f5cae1ff84bf6844cba97e265c4de204b47620d135789c0": {
+      "status": "superseded",
+      "why": "revised by 0038da9d3a633a72b7dd2271fd54d616eabf5c5b354a8e44bca5f07f4f1376bf",
+      "at": "2026-12-03T10:00:03.785Z"
+    },
+    "0038da9d3a633a72b7dd2271fd54d616eabf5c5b354a8e44bca5f07f4f1376bf": {
+      "status": "accepted",
+      "at": "2026-12-03T10:02:03.681Z",
+      "levels": [],
+      "path": "site",
+      "title": "Six Bangladesh orders show why a close total can conceal a large difference for each medicine"
     }
   }
 }
