@@ -1,5 +1,5 @@
 {
-  "heartbeat": "2026-12-03T14:53:03.624Z",
+  "heartbeat": "2026-12-03T15:53:03.742Z",
   "blacklist": [],
   "suspended": [],
   "cases": [],
@@ -503,6 +503,26 @@
       "levels": [],
       "path": "site",
       "title": "Six Bangladesh orders show why a close total can conceal a large difference for each medicine"
+    },
+    "0014fffa50e0d25f5a71461ac250c492b19b30506c26c8220708bed87c2209fa": {
+      "status": "accepted",
+      "at": "2026-12-03T15:33:04.860Z",
+      "levels": [],
+      "path": "site",
+      "title": "Open Results with what may be new across thirteen studies"
+    },
+    "001da607654360e9447241f72a64a35e043bb49c16f780d27dd5bd263cd25969": {
+      "status": "accepted",
+      "at": "2026-12-03T15:51:04.174Z",
+      "levels": [],
+      "path": "corpus/gaia-wide-binary-companions/outer-bin-check.md",
+      "files": [
+        "corpus/gaia-wide-binary-companions/outer-bin-check.md",
+        "corpus/gaia-wide-binary-companions/outer-bin-python-replay.md",
+        "corpus/gaia-wide-binary-companions/outer-bin-esa-responses.md"
+      ],
+      "bet": "b-gaia-wide-binary-companions",
+      "title": "Five Gaia orbit exclusions lowered the widest-bin median by 3.02 m/s"
     }
   }
 }
