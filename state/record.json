@@ -1,5 +1,5 @@
 {
-  "heartbeat": "2026-12-03T08:52:03.095Z",
+  "heartbeat": "2026-12-03T09:52:03.157Z",
   "blacklist": [],
   "suspended": [],
   "cases": [],
@@ -8,7 +8,7 @@
       "score": 6
     },
     "8d2122b14e9791428a62f69a273ac126407898d267c0c081d8d2fa4dbf31cb47": {
-      "score": 7
+      "score": 8
     },
     "f6fac4ced5ae292d2e2baee9b7fb7a604e75d2c645a43be8c95213b52cf1c62c": {
       "score": 2.5
@@ -17,10 +17,13 @@
       "score": 8
     },
     "dbb885c619acd2d5a5b96354a50bb534b3ebbf867ef938c5df70aff56a650534": {
-      "score": 3.5
+      "score": 4.5
     },
     "f393de9301bc6fbd05f4ef2c0c38101e8c10a3488471dbec1c06fc975d9bcc15": {
       "score": 1
+    },
+    "e359b0954d8cf6ece8990143a49ce37917254a39dc8a5ecd988ed627cded5c26": {
+      "score": 2
     }
   },
   "submissions": {
@@ -442,6 +445,52 @@
       "levels": [],
       "path": "site",
       "title": "What four plant opening dates change in Illinois’s summer power forecast"
+    },
+    "003e81a023e29051a9c39b799b965a031fec2b0d0f06dfa4ffea9a0ad0293612": {
+      "status": "accepted",
+      "at": "2026-12-03T09:11:04.069Z",
+      "levels": [],
+      "path": "corpus/climate/marine-low-cloud-withheld-years/finding.md",
+      "files": [
+        "corpus/climate/marine-low-cloud-withheld-years/finding.md",
+        "corpus/climate/marine-low-cloud-withheld-years/paired-errors.csv",
+        "corpus/climate/marine-low-cloud-withheld-years/replay.py",
+        "corpus/climate/marine-low-cloud-withheld-years/verify-grid.py",
+        "corpus/climate/marine-low-cloud-withheld-years/independent-check.md",
+        "corpus/climate/marine-low-cloud-withheld-years/independent_replay.py"
+      ],
+      "bet": "b-marine-low-cloud-withheld-years",
+      "title": "One weather index retained 77% of the four-predictor gain in historical marine low-cloud prediction"
+    },
+    "003b62489464933f696c2c30c078259d5c1ab1640eeb9f5dbaad4e8bc43e1d84": {
+      "status": "superseded",
+      "why": "revised by 001dbdb41aead6c992f38abfc71715dc6fceadcfbb830de9c184161a6bd2db79",
+      "at": "2026-12-03T09:36:03.743Z"
+    },
+    "001dbdb41aead6c992f38abfc71715dc6fceadcfbb830de9c184161a6bd2db79": {
+      "status": "accepted",
+      "at": "2026-12-03T09:39:04.083Z",
+      "levels": [],
+      "path": "site",
+      "title": "Local estimates of past cloud cover beat a single weather index in three oceans"
+    },
+    "0007be21057d7e164a93c2cf415598becb7b79fc155c43e4b31339978a2ed78a": {
+      "status": "accepted",
+      "at": "2026-12-03T09:45:04.488Z",
+      "levels": [
+        "recomputed"
+      ],
+      "path": "corpus/health/bangladesh-hypertension-order-prices/finding.md",
+      "files": [
+        "corpus/health/bangladesh-hypertension-order-prices/finding.md",
+        "corpus/health/bangladesh-hypertension-order-prices/order-lines.csv",
+        "corpus/health/bangladesh-hypertension-order-prices/source-audit.md",
+        "corpus/health/bangladesh-hypertension-order-prices/worksheet.tsv",
+        "corpus/health/bangladesh-hypertension-order-prices/replay.py",
+        "corpus/health/bangladesh-hypertension-order-prices/independent-order-check.md"
+      ],
+      "bet": "b-bangladesh-hypertension-order-prices",
+      "title": "Two hypertension medicines cost Tk 5.21 million more on six Bangladesh orders than the study prices imply"
     }
   }
 }
