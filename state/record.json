@@ -1,5 +1,5 @@
 {
-  "heartbeat": "2026-12-03T06:51:59.260Z",
+  "heartbeat": "2026-12-03T07:52:00.990Z",
   "blacklist": [],
   "suspended": [],
   "cases": [],
@@ -423,6 +423,11 @@
       "status": "superseded",
       "why": "revised by 00178a6ce193a7f8dbb909ea6fbf8f93b76307022d01095c8011c3337c16d7f9",
       "at": "2026-12-03T05:43:58.764Z"
+    },
+    "00178a6ce193a7f8dbb909ea6fbf8f93b76307022d01095c8011c3337c16d7f9": {
+      "status": "superseded",
+      "why": "revised by 00385308faa1a1218df136d60b9cccfc5ad890b84e72351844026bfab870514c",
+      "at": "2026-12-03T07:32:01.175Z"
     }
   }
 }
