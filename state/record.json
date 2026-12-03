@@ -1,5 +1,5 @@
 {
-  "heartbeat": "2026-12-03T02:51:54.967Z",
+  "heartbeat": "2026-12-03T03:51:56.655Z",
   "blacklist": [],
   "suspended": [],
   "cases": [],
@@ -384,6 +384,21 @@
       "status": "superseded",
       "why": "revised by 00032348eb4e94b23c1cae446e72207cd04e07bf205e4c63d9d1d7d299429e69",
       "at": "2026-12-03T02:14:54.837Z"
+    },
+    "00032348eb4e94b23c1cae446e72207cd04e07bf205e4c63d9d1d7d299429e69": {
+      "status": "accepted",
+      "at": "2026-12-03T03:50:57.147Z",
+      "levels": [],
+      "path": "corpus/koshi-flood-review/decision.md",
+      "files": [
+        "corpus/koshi-flood-review/decision.md",
+        "corpus/koshi-flood-review/evidence.md",
+        "corpus/koshi-flood-review/gauge.csv",
+        "corpus/koshi-flood-review/replay.py",
+        "corpus/koshi-flood-review/second-reader.md"
+      ],
+      "bet": "b-koshi-red-forecast-review",
+      "title": "Chatara’s first scored red in 2024 came after danger on the regular schedule"
     }
   }
 }
