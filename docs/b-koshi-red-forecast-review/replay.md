@@ -10,6 +10,7 @@ import json
 import sys
 from collections import defaultdict
 from datetime import date, datetime, timedelta, timezone
+from itertools import product
 from pathlib import Path
 
 NPT = timezone(timedelta(hours=5, minutes=45))
@@ -63,8 +64,43 @@ for day in red_windows:
     print("Observed red window starting", day, "highest retained reading", max(windows[day]))
 # Conditional on matching these bulletin windows and series to DHM's three red
 # observed windows. The earlier of them is yellow in the reproduced 27 Sep issue.
+
+# Given a run of red issues, the first eligible issue under the 2025 rule
+# can be its first issue, a later issue, or absent throughout the run.
+def episode_outcomes(length):
+    outcomes = {(0, 0), (1, 0)}  # (added episodes, shared episodes called earlier)
+    if length >= 2:
+        outcomes.add((0, 1))
+    return outcomes
+
+
+def season_outcomes(known_pair, unknown_cells):
+    # A season is an ordered list of lengths of consecutive red runs.
+    # The reconstructed September pair must be in the same run.
+    possible = set()
+    for total_days in range(known_pair, known_pair + unknown_cells + 1):
+        for breaks in product((False, True), repeat=total_days - 1):
+            lengths = [1]
+            for new_run in breaks:
+                if new_run:
+                    lengths.append(1)
+                else:
+                    lengths[-1] += 1
+            if max(lengths) < known_pair:
+                continue
+            for cases in product(*(episode_outcomes(n) for n in lengths)):
+                added = sum(case[0] for case in cases)
+                earlier = sum(case[1] for case in cases)
+                possible.add((added, earlier))
+    return sorted(possible)
+
 if len(red_windows) == sum(row[3] for row in matrices[0]) and date(2024, 9, 27) in red_windows:
     red_days = [d for d in red_windows if d != date(2024, 9, 27)]
     if len(red_days) == sum(matrices[0][3]):
         starts = [d for d in red_days if d - timedelta(days=1) not in red_days]
         print("Inferred same-day red issues:", red_days, "episode starts:", starts)
+        if len(red_days) == 2 and len(starts) == 1:
+            missing_cells = sum(125 - sum(map(sum, m)) for m in matrices)
+            print("September (added, earlier) possibilities:", sorted(episode_outcomes(2)))
+            print("Season (added, earlier) coverage bounds:",
+                  season_outcomes(len(red_days), missing_cells))
