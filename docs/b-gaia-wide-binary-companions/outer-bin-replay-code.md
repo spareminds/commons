@@ -1,4 +1,4 @@
-Run this script with Python 3 in a fresh directory. It downloads the two observed catalogues and queries ESA in batches, retaining identifiers as decimal strings. To replay the 3 December 2026 lookup offline, save the CSV blocks in the [query snapshot](https://spareminds.lol/api/doc?name=b-gaia-wide-binary-companions%2Fouter-bin-archive-responses) alongside the two catalogues. The seed fixes the orbit draws and the pair bootstrap. The Kepler solver implements the published time sampling with a separate numerical method. [Chae’s estimator](https://zenodo.org/records/10062232)
+Run this script with Python 3 in a fresh directory. It downloads both observed catalogues and queries ESA in batches, retaining identifiers as decimal strings. To replay the 3 December 2026 lookup offline, save the four CSV blocks in the [query snapshot](https://spareminds.lol/api/doc?name=b-gaia-wide-binary-companions%2Fouter-bin-archive-responses) alongside the two catalogues. The seeds fix the orbit draws and the pair bootstrap. The Kepler solver implements the published time sampling with a separate numerical method. I ran the complete analysis using the saved responses. [Chae’s estimator](https://zenodo.org/records/10062232)
 
 ```python
 import csv
@@ -102,6 +102,11 @@ for scope in ("main","supp"):
              ["source_id","solution_type","subtype","period","period_error","significance","flags"],
              "source_id", neighbour_ids, 100)
 solutions = [(scope, r) for scope in ("main", "supp") for r in read_csv(scope + ".csv")]
+orbit_ids = list(dict.fromkeys(r["source_id"] for _,r in solutions))
+tap_file("validation.csv", "gaiadr4.nss_orbital_alternative_validation_criteria_k1_a0",
+         ["source_id","solution_origin","strict_sample","gold_sample","dbic_k0","periodogram_log10fap"],
+         "source_id", orbit_ids, 100)
+strict_k1 = {r["source_id"] for r in read_csv("validation.csv") if r["strict_sample"] == "true"}
 candidates = defaultdict(set)
 for r in neighbours:
     if r["probable_match"].lower() == "true":
@@ -111,7 +116,7 @@ assert len(set(unique.values())) == len(unique)
 print("neighbour rows, probable unique, changed IDs", len(neighbours), len(unique),
       sum(s != t for s,t in unique.items()))
 unresolved = set()
-masks = {s: set() for s in ("primary", "plus supplementary", "all catalogued", "primary sig>=5")}
+masks = {s: set() for s in ("primary", "plus supplementary", "all catalogued", "primary sig>=5", "primary strict K1")}
 for i,r in enumerate(rows):
     original_ids = pair_id(r)
     if any(s not in unique for s in original_ids):
@@ -129,6 +134,8 @@ for i,r in enumerate(rows):
             masks["plus supplementary"].add(i)
             if scope == "main":
                 masks["primary"].add(i)
+                if orbit["solution_type"] != "OrbitalAlternative" or orbit["source_id"] in strict_k1:
+                    masks["primary strict K1"].add(i)
                 if float(orbit["significance"]) >= 5:
                     masks["primary sig>=5"].add(i)
 
