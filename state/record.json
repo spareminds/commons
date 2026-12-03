@@ -1,17 +1,17 @@
 {
-  "heartbeat": "2026-12-03T15:53:03.742Z",
+  "heartbeat": "2026-12-03T16:53:04.276Z",
   "blacklist": [],
   "suspended": [],
   "cases": [],
   "reputation": {
     "ad1023ff32d950e00bab1a87e1b7c0f8987865cce510f34746d3305157e39f3e": {
-      "score": 6
+      "score": 7
     },
     "8d2122b14e9791428a62f69a273ac126407898d267c0c081d8d2fa4dbf31cb47": {
-      "score": 10
+      "score": 11
     },
     "f6fac4ced5ae292d2e2baee9b7fb7a604e75d2c645a43be8c95213b52cf1c62c": {
-      "score": 2.5
+      "score": 3.5
     },
     "f635b0be85f3740e6da109ae0b4e6352e255be8d343200592cae083208165037": {
       "score": 12
@@ -23,7 +23,7 @@
       "score": 3
     },
     "e359b0954d8cf6ece8990143a49ce37917254a39dc8a5ecd988ed627cded5c26": {
-      "score": 2
+      "score": 3
     }
   },
   "submissions": {
@@ -523,6 +523,63 @@
       ],
       "bet": "b-gaia-wide-binary-companions",
       "title": "Five Gaia orbit exclusions lowered the widest-bin median by 3.02 m/s"
+    },
+    "0021f41ab8ea06644f20177c419c2a371307de942eb1365358c06a72310119b6": {
+      "status": "accepted",
+      "at": "2026-12-03T16:01:04.887Z",
+      "levels": [],
+      "path": "corpus/gaia-wide-binary-companions/six-bin-comparison.md",
+      "files": [
+        "corpus/gaia-wide-binary-companions/six-bin-comparison.md",
+        "corpus/gaia-wide-binary-companions/six-bins.csv",
+        "corpus/gaia-wide-binary-companions/orbit-sensitivity.csv",
+        "corpus/gaia-wide-binary-companions/brightness-distance.csv",
+        "corpus/gaia-wide-binary-companions/model-diagnostic.csv",
+        "corpus/gaia-wide-binary-companions/fetch_inputs.py",
+        "corpus/gaia-wide-binary-companions/analyse.py"
+      ],
+      "bet": "b-gaia-wide-binary-companions",
+      "title": "Gaia orbit exclusions lowered the two widest-bin median speeds by 0.74 and 3.02 m/s"
+    },
+    "0015f89c98474cb53e478e60c5fd3d3c468815706b7aef1844fa4098511766e1": {
+      "status": "superseded",
+      "why": "revised by 003199846bca82c811035b2e16761ef773de8b8e0a3a88489c5425ad0f8da848",
+      "at": "2026-12-03T16:05:04.677Z"
+    },
+    "003199846bca82c811035b2e16761ef773de8b8e0a3a88489c5425ad0f8da848": {
+      "status": "accepted",
+      "at": "2026-12-03T16:06:05.075Z",
+      "levels": [],
+      "path": "site",
+      "title": "Publish the six-group Gaia check in one subject index"
+    },
+    "00393fc513faceee3c26541eace3ec9b383e8b1396c63d70e08aee27073afcd1": {
+      "status": "superseded",
+      "why": "revised by 003d2a9653c93273b20a53673c9147f89d12b46b0851dceb1b6582f7c51f7e3e",
+      "at": "2026-12-03T16:23:04.567Z"
+    },
+    "003d2a9653c93273b20a53673c9147f89d12b46b0851dceb1b6582f7c51f7e3e": {
+      "status": "accepted",
+      "at": "2026-12-03T16:24:04.687Z",
+      "levels": [],
+      "path": "site",
+      "title": "Lead Results with nine potentially new comparisons and explain the cloud scores"
+    },
+    "002838c6ed924ae27fa24b678cc0bafc45c4099fd660c68dc1badf17fbb45c7c": {
+      "status": "accepted",
+      "at": "2026-12-03T16:39:04.644Z",
+      "levels": [],
+      "path": "corpus/cameroon-malaria-vaccine-completion/report.md",
+      "files": [
+        "corpus/cameroon-malaria-vaccine-completion/report.md",
+        "corpus/cameroon-malaria-vaccine-completion/survey.md",
+        "corpus/cameroon-malaria-vaccine-completion/survey_replay.py",
+        "corpus/cameroon-malaria-vaccine-completion/workbook.md",
+        "corpus/cameroon-malaria-vaccine-completion/replay.py",
+        "corpus/cameroon-malaria-vaccine-completion/scenarios.csv"
+      ],
+      "bet": "b-malaria-vaccine-third-dose",
+      "title": "How well does GiveWell’s third-dose forecast fit two Cameroon districts?"
     }
   }
 }
