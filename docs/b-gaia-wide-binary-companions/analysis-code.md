@@ -150,7 +150,7 @@ def obs_summary(g,key='primary',nboot=4000):
 
 def report(file,rows):
     with (root/file).open('w',newline='') as f:
-        w=csv.DictWriter(f,fieldnames=rows[0].keys(),lineterminator='\n')
+        w=csv.DictWriter(f,fieldnames=list(dict.fromkeys(k for row in rows for k in row)),lineterminator='\n')
         w.writeheader()
         for r in rows:
             w.writerow({k:round(v,9) if type(v)==float else v for k,v in r.items()})
@@ -163,7 +163,7 @@ for name,items in samples.items():
         primary=obs_summary(g)
         summary.append(dict(sample=name,bin=i+1,low_kau=10**edges[i]/1000,high_kau=10**edges[i+1]/1000,**primary))
         for key in ('validated_main','validated_combined','strict','combined','main_any','any'):
-            sensitivity.append(dict(sample=name,bin=i+1,screen=key,**obs_summary(g,key,0)))
+            sensitivity.append(dict(sample=name,bin=i+1,screen=key,**obs_summary(g,key,4000 if key=='validated_main' else 0)))
         cc=[v for v in g if v['known']]
         sensitivity.append(dict(sample=name,bin=i+1,screen='complete_primary',**obs_summary(cc,nboot=0)))
         # Equal-count strata within bin; retain the same thresholds before/after.
@@ -182,16 +182,25 @@ for name,items in samples.items():
                              float(o['e']),float(o['e0']),float(o['e1'])))
             keep=[j for j,v in enumerate(g) if 'primary' not in v['hit']]
             rng=random.Random(20261203+i)
-            pre=[];post=[]
+            pre=[];post=[]; paired_model_shifts=[]
+            boot=random.Random(19683+i)
+            is_kept=set(keep)
             for _ in range(1000):
                 draw=[orbit_draw(rng,*arg) for arg in args]
                 pre.append(logmedian(draw))
                 post.append(logmedian([draw[j] for j in keep]))
+                # Bootstrap complete pairs and share a simulated orbit across the two fits.
+                idx=boot.choices(range(len(g)),k=len(g))
+                retained=[j for j in idx if j in is_kept]
+                delta_obs=logmedian([g[j]['obs'] for j in retained])-logmedian([g[j]['obs'] for j in idx])
+                delta_sim=logmedian([draw[j] for j in retained])-logmedian([draw[j] for j in idx])
+                paired_model_shifts.append(delta_obs-delta_sim)
             n0,n1=10**statistics.mean(pre),10**statistics.mean(post)
             models.append(dict(bin=i+1,fig13=[-.008,-.001,.005,.045,.076,.085][i],
                 replay_log_ratio=math.log10(primary['pre']/n0),draw_sd=statistics.stdev(pre),
                 mc_se=statistics.stdev(pre)/math.sqrt(len(pre)),
-                newton_pre=n0,newton_post=n1,ratio_pre=primary['pre']/n0,ratio_post=primary['post']/n1))
+                newton_pre=n0,newton_post=n1,ratio_pre=primary['pre']/n0,ratio_post=primary['post']/n1,delta_dex=math.log10(primary['post']/n1)-math.log10(primary['pre']/n0),
+                delta_dex_q025=pct(paired_model_shifts,.025),delta_dex_q975=pct(paired_model_shifts,.975)))
 report('six-bins.csv',summary)
 report('sensitivity.csv',sensitivity)
 report('strata.csv',strata)
