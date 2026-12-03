@@ -48,7 +48,11 @@ nb,cols=tap_rows(ids,'dr3_source_id','dr3_source_id,source_id,probable_match','d
 save('neighbours.csv',nb,cols)
 pids={r['dr3_source_id'] for r in nb if r['probable_match'].lower()=='true'}
 targets=[r['source_id'] for r in nb if r['probable_match'].lower()=='true' or r['dr3_source_id'] not in pids]
+alternatives=set()
 for kind,suf in [('main',''),('supp','_supp')]:
     table='nss_two_body_orbit'+suf
     rows,cols=tap_rows(targets,'source_id','source_id,solution_type,period,period_error,significance,flags',table)
     save(kind+'.csv',rows,cols)
+    alternatives.update(r['source_id'] for r in rows if r['solution_type']=='OrbitalAlternative')
+rows,cols=tap_rows(sorted(alternatives),'source_id','source_id,solution_origin,strict_sample,gold_sample,dbic_k0,periodogram_log10fap','nss_orbital_alternative_validation_criteria_k1_a0')
+save('validation.csv',rows,cols)
