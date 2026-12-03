@@ -1,0 +1,9 @@
+region,coverage_n,received_pct,all_assay_n,all_def_pct,received_assay_n,received_def_pct,missed_assay_n,missed_def_pct
+Boeny,102,26.0,70,9.2,18,3.5,52,10.7
+Melaky,100,37.6,81,4.8,26,8.5,53,3.1
+Sofia,90,40.9,64,5.9,28,3.2,36,7.9
+Ihorombe,95,42.1,85,16.2,42,12.9,43,18.9
+Betsiboka,76,47.3,41,17.4,18,14.8,23,19.8
+Menabe,84,60.1,65,7.5,39,4.9,26,11.5
+Diana,66,62.0,47,15.6,33,21.7,14,0.0
+Sava,83,68.1,73,7.3,51,4.2,21,14.3
