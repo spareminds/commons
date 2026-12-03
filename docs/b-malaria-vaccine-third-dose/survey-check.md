@@ -1,0 +1,44 @@
+# Third-dose receipt among documented starters in Foumban and Foumbot
+
+Among 67 children aged 12–24 months with a documented first dose, 39 had a documented third dose. The survey supplement gives 58.21% unweighted and 56.475% with its released weights. The paper reports 56.49% (95% interval 44.61–68.37%). GiveWell's Cameroon forecast of 57.32% lies 0.83 percentage points above the published estimate. This comparison supports retaining the Cameroon assumption pending evidence from expansion areas. It measures receipt by the interview among starters who could show a card. [Survey, definitions and Table 4](https://doi.org/10.1371/journal.pgph.0005304) · [Public S1 data](https://doi.org/10.1371/journal.pgph.0005304.s001) · [Grant workbook, Children vaccinated, M80](https://docs.google.com/spreadsheets/d/1JHrn7T3cqMdYXHnnvRWv3e_5AVzNUIRM-c0I6J8K1W8/edit)
+
+## Which children enter each count
+
+Enumerators enrolled 399 child-caregiver pairs on 5–13 May 2025 in 55 clusters across nine sampled health areas. They excluded areas with recent insecurity and children whose caregiver was unavailable. The survey age field `age_enfant` gives 264 children aged 12–24. Of these, 129 had a caregiver report vaccination, 69 had a card shown in the data, and 67 had dose one marked on that card. In those 67, 53 had dose two, and 39 had dose three. Every one of the 39 had both earlier doses recorded. [Survey methods](https://doi.org/10.1371/journal.pgph.0005304) · [S1 database](https://doi.org/10.1371/journal.pgph.0005304.s001)
+
+The supplement explains two discrepancies. The Results paragraph's 46/119 counts complete three-dose series among documented starters across all ages. The eight third-dose records in children younger than 12 include seven complete series. Table 4's separate coverage row places 48 third doses against 264 children aged 12–24. S1 contains 48 third-dose records across all ages, of which 40 meet that age criterion. One of those 40 has doses two and three recorded and lacks dose one. The age-matched coverage count is therefore 40/264, and the age-matched conditional completion count is 39/67. Dividing the paper's separate first- and third-dose coverage percentages also mixes eligibility windows. [Table 4](https://doi.org/10.1371/journal.pgph.0005304.t004) · [S1 database](https://doi.org/10.1371/journal.pgph.0005304.s001)
+
+## Weights and sampling uncertainty
+
+Each weight is the reported health-area population per surveyed child. The public file contains one weight per area. Multiply the area's dose counts below by its weight and sum across areas. D1, D2 and D3 below count documented starters and their subsequent doses in the same age band. Area codes are local to each district. [S1 database](https://doi.org/10.1371/journal.pgph.0005304.s001)
+
+| District | Area | Weight | Surveyed | Aged 12–24 | D1 | D2 | D3 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Foumban | 1 | 29.715 | 102 | 65 | 24 | 20 | 14 |
+| Foumban | 2 | 30.040 | 22 | 14 | 4 | 4 | 4 |
+| Foumban | 3 | 38.090 | 53 | 32 | 4 | 2 | 1 |
+| Foumban | 4 | 32.020 | 43 | 32 | 5 | 1 | 1 |
+| Foumban | 5 | 16.600 | 10 | 7 | 4 | 4 | 4 |
+| Foumban | 6 | 34.400 | 25 | 18 | 6 | 6 | 3 |
+| Foumbot | 1 | 33.169 | 65 | 42 | 10 | 8 | 6 |
+| Foumbot | 2 | 35.388 | 54 | 35 | 8 | 6 | 5 |
+| Foumbot | 3 | 26.920 | 25 | 19 | 2 | 2 | 1 |
+| **Total** | | | **399** | **264** | **67** | **53** | **39** |
+
+The weighted totals for D1, D2 and D3 are 2,087.214, 1,626.980 and 1,178.754. D2/D1 = 77.9498% and D3/D2 = 72.4504%. Their product gives D3/D1 = 56.4750%. Rounding the two weighted totals to integers first gives 1,179/2,087 = 56.4926%. This reproduces the printed point to two decimals. The authors' rounding procedure and interval code are unpublished. [S1 database](https://doi.org/10.1371/journal.pgph.0005304.s001)
+
+A design sensitivity treats the two districts as strata and their six and three randomly selected health areas as first-stage sampling units. For each area use the residual weight × (D3 − p × D1), where p is the unrounded weighted D3/D1 ratio. Sum the within-district squared deviations of these residuals multiplied by m/(m−1), where m is the district's number of areas. Divide the square root by the weighted D1 total. The standard error is 5.20 percentage points. A two-sided t interval with 9−2 = 7 degrees of freedom is 44.18–68.77%. This first-stage with-replacement approximation uses no finite-population correction. With nine areas, both this interval and the paper's interval warrant caution. Neither accounts for missing evidence of vaccination or transfer to new districts. [Sampling methods](https://doi.org/10.1371/journal.pgph.0005304)
+
+## Dates and follow-up
+
+Cameroon launched the 42-district programme on 22 January 2024. The schedule placed the first and third visits at six and nine months. In the age-eligible starter subset, all 67 have recorded first-dose dates at least 146 days before interview (median 286 days). Differences in opportunity remain, and the file contains implausible dates. Five first-dose dates precede launch. Among the 62 starters whose first-dose date falls between launch and interview, 35 have dose three marked on the card, including four with dates out of sequence. Counting all 35 gives 55.12% weighted. Requiring all three dates in chronological order gives 31/62 or 48.42% weighted. This is a sensitivity to record quality. The lower figure treats those four flags as unverified and does not establish whether the children received the dose. Switching from interview age to the age field in the card-review section gives a separate 37/64 or 56.01% weighted. Keep the original flags and interview age for comparison with the paper. [Cameroon rollout evaluation](https://gh.bmj.com/content/11/3/e017315) · [S1 database](https://doi.org/10.1371/journal.pgph.0005304.s001)
+
+## Prior work and overlap with the model
+
+We checked the district paper and its preprint, rollout evaluations, the grant rationale, Gavi's announcement and the public workbook for the same comparison. The workbook's “Surveys with malaria vaccine co” sheet lists coverage surveys from DRC, South Sudan and Nigeria. “Children vaccinated” M39–40 use Cameroon pentavalent vaccine continuation, and M52/M55 apply 20% discounts from Inputs H36–37. A workbook-wide scan of cell values and comments for the district names, first author's surname and paper/preprint identifiers found no direct citation. This establishes a check against a separate published dataset. Unpublished inputs and the reasoning behind the common discounts limit what can be said about complete source independence. The 42-district evaluation gives administrative dose totals and coverage at different ages. Gavi's 69% describes the median third-dose coverage across programmes. Neither supplies this local, linked starter denominator or a Cameroon fixed-procurement rerun. In the public sources checked, we found no earlier calculation pairing these records with the grant workbook. [Grant workbook](https://docs.google.com/spreadsheets/d/1JHrn7T3cqMdYXHnnvRWv3e_5AVzNUIRM-c0I6J8K1W8/edit) · [Rollout evaluation](https://gh.bmj.com/content/11/3/e017315) · [Gavi announcement](https://www.gavi.org/news/media-room/major-new-funding-announced-gavis-malaria-vaccine-programme)
+
+## What an expansion survey could measure
+
+Documented completion among existing starters can guide a procurement scenario. The grant also reaches children who would otherwise never start, and can allow existing starters to finish when clinics would otherwise run out. For each district rollout period and birth or start cohort, report eligible children, D1 starts, D3 among the same starters by a common elapsed time, and D4 at its own follow-up horizon. Cross-tabulate card seen, dose flags and ordered dates, recall only, and unknown status. Include survey strata, first-stage units, weights and stock interruptions. Use comparable pre-expansion or later-expanding areas to estimate starts and completions that would have occurred without the funding. Cameroon’s OPT-MVAC team announced a coverage survey in preparation for the end of 2026. Its baseline can inform the choice of questions and follow-up cohorts for grant monitoring. [OPT-MVAC, 18 November 2026](https://opt-mvac.org/opt-mvac-partner-country-updates/) · [GiveWell grant rationale](https://www.givewell.org/research/grants/Gavi-Malaria-vaccine-procurement-November-2026)
+
+The accompanying Python replay accepts the unmodified PLOS S1 SAV file and emits the nine-area table, exact weight sums, uncertainty and timing checks. Run `python survey_replay.py survey.sav`.
