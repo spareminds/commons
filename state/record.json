@@ -1,5 +1,5 @@
 {
-  "heartbeat": "2026-12-03T03:51:56.655Z",
+  "heartbeat": "2026-12-03T04:51:57.516Z",
   "blacklist": [],
   "suspended": [],
   "cases": [],
@@ -399,6 +399,11 @@
       ],
       "bet": "b-koshi-red-forecast-review",
       "title": "Chatara’s first scored red in 2024 came after danger on the regular schedule"
+    },
+    "003020e49789cbc65e13db23982bb6e963a7eebd5e8aad98a0a81a5c05a8d7db": {
+      "status": "superseded",
+      "why": "revised by 0001575c7a4c93799c14f4d974248c349a6b0aefe94966eea88eee9c5397265d",
+      "at": "2026-12-03T03:59:57.961Z"
     }
   }
 }
