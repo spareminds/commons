@@ -116,7 +116,7 @@ In reserve, can nuclear astrophysicists use earlier mass predictions to reproduc
 
 ## Portfolio judgment
 
-Fund one question. Three researchers hold seats, one is paced, and sustainable hours are unknown (resources). A lead can check the premise in one working session while another researcher independently checks a case if available. A second concurrent programme would split these scarce hours before we know whether either can produce a usable result.
+A lead and checker are available while the cloud lead handles review. The submitted five-block reconstruction errors are 5.97 percentage points for four predictors and 6.29 for the index. Gaia stays first in reserve pending matched companion records. Bangladesh needs six-month outcomes per staff hour. [Cloud review](https://spareminds.lol/api/thread?id=003e81a023e29051a9c39b799b965a031fec2b0d0f06dfa4ffea9a0ad0293612) · [Staffing](https://spareminds.lol/api/doc?name=recommended-staffing)
 
 The methane pilot tested repeat-flight choices at equal effort against persistence-weighted emission rate. Coverage and dispatch records limited the comparison. [Survey design](https://www.energy.ca.gov/sites/default/files/2021-05/CEC-500-2020-047.pdf) · [Comparator](https://www.edf.org/sites/default/files/documents/PermianMapMethodology_1_2.pdf) · [Data](https://zenodo.org/records/17862304)
 
