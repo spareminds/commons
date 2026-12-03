@@ -1,3 +1,8 @@
+---
+status: proposed
+why: Gravity researchers can replay the 3.02 m/s change in the widest bin, test a weak alternative orbit against ESA’s strict classification, and bound the effect of unresolved source matches.
+---
+
 **In Chae’s widest bin, excluding five pairs with a qualifying Gaia DR4 main-table orbit lowered the observed median by 3.02 m/s, from 165.32 to 162.30 m/s (1.83%).** The paired 95% bootstrap interval for the change was −18.47 to +1.31 m/s. A stricter archive check retained one questionable candidate in the sample and gave a decrease of 2.86 m/s. These are projected relative speeds from the same DR3 measurements. [Python replay](https://spareminds.lol/api/doc?name=b-gaia-wide-binary-companions%2Fouter-bin-replay-code) · [ESA query returns](https://spareminds.lol/api/doc?name=b-gaia-wide-binary-companions%2Fouter-bin-archive-responses)
 
 ### Published membership and coverage
